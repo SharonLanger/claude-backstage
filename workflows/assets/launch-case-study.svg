@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="376" height="72" viewBox="0 0 376 72" role="img" aria-labelledby="title desc">
+  <title id="title">🚀 See both workflows in action</title>
+  <desc id="desc">Open the interactive case study of how Theater Model and Iterative Engineering helped build a multi-agent orchestrator.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".3">
+      <stop stop-color="#182442"/><stop offset=".56" stop-color="#0e1930"/><stop offset="1" stop-color="#1c1935"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2=".4">
+      <stop stop-color="#87e6fa"/><stop offset=".47" stop-color="#465b82"/><stop offset="1" stop-color="#b598f4"/>
+    </linearGradient>
+    <linearGradient id="shell" x2="1" y2="0">
+      <stop stop-color="#faffff"/><stop offset=".6" stop-color="#e0edff"/><stop offset="1" stop-color="#8fb2e0"/>
+    </linearGradient>
+    <linearGradient id="fin" x2="1" y2="1">
+      <stop stop-color="#ffb079"/><stop offset="1" stop-color="#f04e60"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#5adeff" stop-opacity=".2"/><stop offset="1" stop-color="#3389cf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes lift{0%,60%,100%{transform:translate(0,0)}28%{transform:translate(2.5px,-2.5px)}}
+    @keyframes spark{0%,100%{opacity:.45}50%{opacity:1}}
+    @media(prefers-reduced-motion:no-preference){
+      .rocket{animation:lift 4s ease-in-out infinite}
+      .stars{animation:spark 2.6s ease-in-out infinite}
+    }
+  </style>
+  <rect x="1" y="1" width="374" height="70" rx="16" fill="url(#base)" stroke="url(#edge)" stroke-width="1.5"/>
+  <circle cx="39" cy="36" r="35" fill="url(#aura)"/>
+  <g class="stars" fill="#93e7ff">
+    <path d="M19 13q0 5-5 5 5 0 5 5 0-5 5-5-5 0-5-5M57 44q0 4-4 4 4 0 4 4 0-4 4-4-4 0-4-4"/>
+    <circle cx="13" cy="40" r="1.2"/><circle cx="44" cy="58" r="1"/><circle cx="34" cy="13" r="1"/>
+  </g>
+  <g class="rocket">
+    <g transform="translate(39 34) rotate(43)">
+      <path d="M0 29Q-12 10 0 11Q12 10 0 29" fill="#ff7955"/>
+      <path d="M0 24Q-7 10 0 12Q7 10 0 24" fill="#ffdf8a"/>
+      <path d="M-6 0Q-15 3-14 17L-5 11H5L14 17Q15 3 6 0" fill="url(#fin)"/>
+      <path d="M-6 10H6L5 15H-5Z" fill="#6085b4"/>
+      <path d="M0-24Q-13-12-7 11H7Q13-12 0-24" fill="url(#shell)"/>
+      <path d="M0-24Q-5-19-7-12Q0-10 7-12Q5-19 0-24" fill="url(#fin)"/>
+      <circle r="5.4" cy="-3" fill="#19385c"/><circle r="3.6" cy="-3" fill="#62d5ff"/>
+      <circle cx="-1" cy="-4" r="1.4" fill="#e8ffff"/>
+    </g>
+  </g>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-weight="700">
+    <text x="74" y="27" fill="#ffcf93" font-size="10.5" letter-spacing="1.55">INTERACTIVE CASE STUDY</text>
+    <text x="73" y="51" fill="#f5f8ff" font-size="17.5" letter-spacing="-.35">See both workflows in action</text>
+  </g>
+  <circle cx="340" cy="36" r="17" fill="#322d45" stroke="#877492"/>
+  <path d="M334 42L346 30M335 30H346V41" stroke="#ffda9d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

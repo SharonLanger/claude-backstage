@@ -8,11 +8,12 @@ I built this orchestrator with Iterative Engineering. For about six months, **it
 
 Each phase of a blueprint can run one agent or a team in parallel. I can add checkpoints to verify the work between phases and resume an interrupted run where it left off.
 
-<!-- When the walkthrough is published, link the picture to the hosted HTML page and remove the “Coming soon” labels. -->
-<picture>
-  <source media="(max-width: 640px)" srcset="assets/blueprint-preview-mobile.svg" />
-  <img src="assets/blueprint-preview.svg" alt="sl-blueprint-run, milestone 3. The tests passed. Why four more fixes? See it in action. Interactive case study coming soon." />
-</picture>
+<a href="https://sharonlanger.github.io/claude-backstage/multi-agent-runner-workflow.html">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/blueprint-preview-mobile.svg" />
+    <img src="assets/blueprint-preview.svg" alt="Launch interactive case study. The tests passed. Why keep improving?" />
+  </picture>
+</a>
 
 [How it works](#how-it-works) · [Under the hood](#under-the-hood) · [Quick start](#quick-start) · [Example walkthrough](#example-walkthrough) · [File tree](#file-tree)
 

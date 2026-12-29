@@ -8,11 +8,12 @@ I built `sl-blueprint-run` with the Theater Model. For about six months, it’s 
 
 Only the **Skill Change Agent** could apply a fix. I decided when the team could move to the next milestone.
 
-<!-- When the interactive walkthrough is published, link this picture to its #cast section and remove the Coming soon labels. -->
-<picture>
-  <source media="(max-width: 640px)" srcset="assets/blueprint-preview-mobile.svg" />
-  <img src="assets/blueprint-preview.svg" alt="Production case study. Meet the cast and follow a fix in sl-blueprint-run. Launch interactive case study — coming soon." />
-</picture>
+<a href="https://sharonlanger.github.io/claude-backstage/multi-agent-runner-workflow.html">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/blueprint-preview-mobile.svg" />
+    <img src="assets/blueprint-preview.svg" alt="Launch interactive case study. Meet the cast and follow a fix." />
+  </picture>
+</a>
 
 [How a Play runs](#how-a-play-runs) · [Design patterns](#built-on-established-design-patterns) · [Quick start](#quick-start) · [Examples](#examples) · [Documentation](#full-documentation)
 

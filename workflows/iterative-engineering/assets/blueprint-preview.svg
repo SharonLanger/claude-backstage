@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="246" viewBox="0 0 1120 246" role="img" aria-labelledby="title desc">
   <title id="title">See it in action · Production case study</title>
-  <desc id="desc">The tests passed. Why four more fixes? The interactive case study about sl-blueprint-run is coming soon.</desc>
+  <desc id="desc">The tests passed. Why keep improving? Explore the interactive case study.</desc>
   <defs>
     <clipPath id="frame">
       <rect width="1120" height="246" rx="22"/>
@@ -188,7 +188,7 @@
     <path d="M289 44v16" stroke="#537393" stroke-width="1.4" opacity="1" fill="none"/>
     <text x="305" y="58" font-size="16" font-weight="600" text-anchor="start" fill="#b9cde8" letter-spacing="1.1" class="mono">MILESTONE 3</text>
     <text x="40" y="124" font-size="39" font-weight="700" text-anchor="start" fill="#f4f8ff" letter-spacing="-1.45">The tests passed.</text>
-    <text x="40" y="174" font-size="39" font-weight="700" text-anchor="start" fill="url(#jewel)" letter-spacing="-1.42">Why four more fixes?</text>
+    <text x="40" y="174" font-size="39" font-weight="700" text-anchor="start" fill="url(#jewel)" letter-spacing="-1.42">Why keep improving?</text>
     <path d="M43 206h61" stroke="#6bf4cb" stroke-width="3" opacity="0.9" fill="none"/>
     <path d="M112 206h12" stroke="#65e6ff" stroke-width="3" opacity="0.7" fill="none"/>
     <path d="M132 206h5" stroke="#ba9bff" stroke-width="3" opacity="0.6" fill="none"/>
@@ -217,7 +217,7 @@
       <path d="M1015 93l10 10-10 10" stroke="#623034" stroke-width="4" opacity="0.55" fill="none"/>
       <path d="M1028 93l10 10-10 10" stroke="#27152b" stroke-width="4" opacity="1" fill="none"/>
     </g>
-    <text x="873" y="211" font-size="19" font-weight="600" text-anchor="middle" fill="#ffdece" letter-spacing="-0.2">Interactive case study  ·  Coming soon</text>
+    <text x="873" y="211" font-size="19" font-weight="600" text-anchor="middle" fill="#ffdece" letter-spacing="-0.2">Interactive case study  ·  18 steps</text>
   </g>
   <rect x="1" y="1" width="1118" height="244" rx="21" fill="none" opacity="1" stroke="url(#edge)" stroke-width="1.5"/>
 </svg>
