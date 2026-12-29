@@ -1,6 +1,8 @@
-# Multi-Agent Iteration Scaffold
+# Iterative Engineering
 
-A reusable framework for building AI skills using **milestone-based iteration** and the **theater model** (multi-agent coordination).
+*How agents build and improve.*
+
+A reusable framework for building AI skills using **milestone-based iteration** and the **Theater Model** (multi-agent coordination).
 
 This scaffold contains **the process, not the product**. You bring your own skill — the scaffold provides the iteration system, agent roles, test infrastructure, review dimensions, and versioning rules to develop it systematically.
 
@@ -11,7 +13,7 @@ This scaffold contains **the process, not the product**. You bring your own skil
 1. **Define milestones** — incremental capability targets for your skill
 2. **Write tests** — immutable after approval; the skill adapts to the tests, not the other way around
 3. **Run the iteration loop** — test, reason, fix, re-test, review, decide
-4. **Coordinate agents** — using the theater model (Director, Orchestrator, Leads, Cast)
+4. **Coordinate agents** — using the Theater Model (Director, Orchestrator, Leads, Cast)
 5. **Track progress** — versions, decisions, and review findings over time
 
 ---
@@ -41,13 +43,13 @@ This scaffold contains **the process, not the product**. You bring your own skil
 
 | Component | Purpose |
 |-----------|---------|
-| **Iteration Harness** (`harness-core/`) | The iteration engine — guides, rules, and format specs |
+| **Iterative Engineering** (`harness-core/`) | The iteration engine — guides, rules, and format specs |
 | **Roles** (`harness-core/roles/`) | 16 agent role definitions across 4 acts |
 | **Implementation** (`harness-core/implementation/`) | Milestone structure, test rules, runner guide, report rules |
 | **Skill Review** (`harness-core/skill-review/`) | Review checklists, criteria, and scoring dimensions |
 | **Example Milestone** (`harness-core/implementation/m1-example/`) | 2 mock tests showing the expected test structure |
 | **Mock Examples** (`*-mock.md` files) | Sample outputs showing what each stage of the iteration produces |
-| **Docs** (`harness-core/docs/`) | Methodology documentation — algorithm, theater model, patterns, walkthrough |
+| **Docs** (`harness-core/docs/`) | Methodology documentation — algorithm, Theater Model, patterns, walkthrough |
 
 > All files with a `-mock` suffix are example templates showing the format and content generated during the iteration process. They demonstrate what the Reasoner, Reviewer, and other agents write at each stage. Replace them with real data from your own runs.
 
@@ -74,7 +76,7 @@ The **Director** (you) approves milestone gates. The **Main Agent** orchestrates
 example/
 ├── README.md                                          ← you are here
 └── harness-core/                                 ← the iteration engine
-    ├── README.md                                      ← harness overview, acts & actors
+    ├── README.md                                      ← workflow overview, acts & actors
     ├── iteration-guide.md                             ← iteration flow, versioning, delta rules
     ├── iteration-status.md                            ← mock: current state, what's next, cycle diagram
     ├── format.md                                      ← formatting rules for all outputs

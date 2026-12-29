@@ -8,7 +8,7 @@ Define a Play, split it into Acts, and coordinate agents through a Stage Manager
 
 Start with the [Play template](theater-model/template/README.md), then adapt the roles and stages to your task. The [design-pattern catalog](theater-model/design-patterns/README.md) explains the model's foundations.
 
-### [Iteration Harness](iteration-harness/README.md)
+### [Iterative Engineering](iteration-harness/README.md)
 
 Bring a skill and improve it through milestones: approve tests, run them, diagnose failures, apply versioned fixes, and review quality before advancing. Separate agent roles handle testing, reasoning, changes, and review.
 

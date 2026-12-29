@@ -1,5 +1,7 @@
 # Theater Model
 
+*How agents collaborate.*
+
 Most multi-agent workflows fail the same way: context bloats, retries repeat mistakes, state scatters across conversations, and recovery means starting over. The Theater Model is a structured execution framework — built on [36 established design patterns](design-patterns/README.md) from Anthropic, OpenAI, Google, AWS, Microsoft, and OWASP — that solves these problems architecturally, not with prompting tricks.
 
 A **Play** defines the work. **Acts** break it into sequential steps. **Leads** and **Cast** do the work. A **Stage Manager** coordinates. A **Checklist Agent** verifies. A **Director** (human) decides at **Gates**. Every agent gets fresh context, bounded retries, and file-based state — producing cache-efficient, recoverable, auditable executions by default.

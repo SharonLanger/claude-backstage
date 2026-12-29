@@ -34,5 +34,5 @@ This folder is **not modified during iteration**. Agents read from it but never 
 
 - Keep files **focused and concise** — agents have limited context windows
 - Use **clear headings** so agents can find relevant sections quickly
-- **Don't duplicate** content that's already in the iteration harness (test rules, role definitions, etc.)
+- **Don't duplicate** content that's already in the Iterative Engineering workflow (test rules, role definitions, etc.)
 - Rename this folder to match your skill (e.g., `my-skill-docs/`) and update references in `format.md`
