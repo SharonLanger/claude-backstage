@@ -1,32 +1,18 @@
-# Design Patterns
+# Design patterns
 
-The Theater Model wasn't designed by intuition and then justified after the fact. It was built on top of established AI agent design patterns — the same patterns published by Anthropic, OpenAI, Google, AWS, Microsoft, and OWASP as best practices for building reliable, efficient, and controllable agent systems.
+How does a new agent pick up a task without inheriting a whole conversation? What should happen when a check fails? This guide connects those questions to decisions in the [Theater Model](../README.md).
 
-This folder traces **36 of those patterns** back to the specific structural decisions in the Theater Model that implement them.
+The [pattern index](pattern-summary.md) contains **33 patterns, 2 principles and 2 anti-patterns**. The labels and mappings are specific to this project. Each entry links to related guidance from Anthropic, OpenAI, Google, Microsoft, AWS or OWASP.
 
-## Why this matters
+## Four design goals
 
-Most multi-agent frameworks solve one problem well and ignore the rest. They optimize for orchestration but leak context. They add retries but lose state. They checkpoint but don't scope. The Theater Model's architecture addresses four concerns simultaneously — not because it tries to do everything, but because the same structural choices (fresh agents, file-based state, fixed decomposition, role-scoped loading) produce multiple benefits at once.
+| Guide | Design decision | What to look for |
+| --- | --- | --- |
+| [Consolidation](consolidation.md) | Keep the plan, progress, handoffs and verification reports in one Play folder. | Can someone reconstruct a Run from its files? |
+| [Cache efficiency](cache-efficiency.md) | Keep shared instructions stable and load task-specific inputs separately. | Which parts of a prompt can a runtime reuse across calls? |
+| [Recoverability](recoverability.md) | Record confirmed progress, limit retries and escalate unresolved failures. | Who acts when a check fails or a session ends? |
+| [Minimal context](minimal-context.md) | Give each role a defined set of inputs and a narrow assignment. | What does the agent actually need for its task? |
 
-That's not a coincidence. It's what happens when the underlying patterns reinforce each other instead of competing.
+A single decision can serve several goals. For example, a Lead publishes its work to `handoffs/<act>/`. The next Lead can read the result directly, and a replacement Stage Manager can inspect it when resuming a Run.
 
-## The four benefits
-
-| Benefit | What it means | Why it's hard to get without the right patterns |
-|---------|---------------|--------------------------------------------------|
-| **Consolidation** | One folder is the entire system of record | Most systems scatter state across conversations, databases, and memory — making recovery a reconstruction project |
-| **Cache efficiency** | Stable structure produces high prompt-cache hit rates | Dynamic prompt construction defeats caching; fixed decomposition + file-based references make it structural |
-| **Recoverability** | Bounded failure, structured recovery, zero re-work | Retries without checkpoints re-do work; retries without fresh context repeat mistakes; retries without bounds burn money |
-| **Minimal context** | Each agent loads only what it needs | Shared-context architectures grow quadratically; the Theater Model's context is O(1) per agent regardless of Play size |
-
-## In this folder
-
-| File | What it covers |
-|------|----------------|
-| [consolidation.md](consolidation.md) | 8 patterns — how file-based state eliminates external dependencies |
-| [cache-efficiency.md](cache-efficiency.md) | 12 patterns — how fixed structure and `@` references maximize prompt caching |
-| [recoverability.md](recoverability.md) | 15 patterns — how bounded retries, checkpoints, and escalation prevent waste |
-| [minimal-context.md](minimal-context.md) | 15 patterns — how role-scoping and fresh agents keep context small and focused |
-| [pattern-summary.md](pattern-summary.md) | Cross-reference table of all 36 patterns with source publication links |
-
-Each file describes the benefit in plain terms, explains how the Theater Model achieves it structurally, and includes a table mapping each relevant pattern to its implementation — with every pattern name linking to the original published research.
+[Compare the mappings](pattern-summary.md#all-patterns) · [Original publications](pattern-summary.md#source-publications)

@@ -65,4 +65,5 @@ This was open question 2.2 — now resolved: the Agent tool's existing behavior 
 - [agents/stage-manager.md](../agents/stage-manager.md) — SM delegation and recovery mechanics
 - [acts/roles.md](../acts/roles.md) — Lead/Cast context decisions and delegation chain
 - [agents/checklist-agent.md](../agents/checklist-agent.md) — fresh-instance design rationale
-- [open-questions.md](../../claude-analysis/open-questions/open-questions.md) — questions 2.1 and 2.2 (resolved), question 1.4 (Gate slug length, resolved)
+- [Recovery rules](../execution/recovery.md#retry-mechanics) — resuming a Lead or replacing an unavailable instance
+- [Gate schema](../schemas/play-md.md#gate-schema) — naming a Gate and choosing the slug length

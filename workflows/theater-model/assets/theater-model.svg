@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="282" viewBox="0 0 1120 282" role="img" aria-labelledby="title desc">
+  <title id="title">Theater Model</title>
+  <desc id="desc">How agents collaborate. A Lead and two members of the Cast share the stage.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1120" height="282" rx="22"/>
+    </clipPath>
+    <linearGradient id="ink" x1="0" x2="1" y1="0" y2=".45">
+      <stop offset="0%" stop-color="#091328"/>
+      <stop offset="58%" stop-color="#080f20"/>
+      <stop offset="100%" stop-color="#0c1127"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop offset="0%" stop-color="#774351"/>
+      <stop offset="45%" stop-color="#462a44"/>
+      <stop offset="75%" stop-color="#804246"/>
+      <stop offset="100%" stop-color="#58374d"/>
+    </linearGradient>
+    <radialGradient id="rose">
+      <stop offset="0%" stop-color="#ff537b" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff537b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gold">
+      <stop offset="0%" stop-color="#ff9c43" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff9c43" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stage">
+      <stop offset="0%" stop-color="#261527"/>
+      <stop offset="48%" stop-color="#170f22"/>
+      <stop offset="80%" stop-color="#221226"/>
+      <stop offset="100%" stop-color="#1e1222"/>
+    </linearGradient>
+    <linearGradient id="warm">
+      <stop offset="0%" stop-color="#fff5d6"/>
+      <stop offset="42%" stop-color="#ffdb98"/>
+      <stop offset="78%" stop-color="#ffb182"/>
+      <stop offset="100%" stop-color="#ff9896"/>
+    </linearGradient>
+    <linearGradient id="drama">
+      <stop offset="0%" stop-color="#ffa875" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#ffab76" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ffdc8d" stop-opacity="1"/>
+      <stop offset="83%" stop-color="#ffa178" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffa178" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffacc" stop-opacity="0.64"/>
+      <stop offset="20%" stop-color="#ffd991" stop-opacity="0.3"/>
+      <stop offset="86%" stop-color="#ffb64e" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffdabb" stop-opacity="0.01"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes breathe{0%,100%{opacity:.4}50%{opacity:1}}
+    @keyframes fly1{0%,4%{stroke-dashoffset:14px;opacity:0}5%{opacity:1}47%{opacity:1}48%,100%{stroke-dashoffset:-96px;opacity:0}}
+    @keyframes fly2{0%,56%{stroke-dashoffset:14px;opacity:0}57%{opacity:1}98%{opacity:1}99%,100%{stroke-dashoffset:-96px;opacity:0}}
+    @keyframes fly3{0%,4%{stroke-dashoffset:14px;opacity:0}5%{opacity:1}47%{opacity:1}48%,100%{stroke-dashoffset:-96px;opacity:0}}
+    @keyframes fly4{0%,56%{stroke-dashoffset:14px;opacity:0}57%{opacity:1}98%{opacity:1}99%,100%{stroke-dashoffset:-96px;opacity:0}}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="1120" height="282" rx="22" fill="url(#ink)" opacity="1" stroke="none" stroke-width="1"/>
+    <rect x="0" y="0" width="1120" height="282" rx="0" fill="url(#stage)" opacity="1" stroke="none" stroke-width="1"/>
+    <ellipse cx="80" cy="0" rx="564" ry="278" fill="url(#rose)" opacity="0.15"/>
+    <ellipse cx="853" cy="258" rx="425" ry="332" fill="url(#rose)" opacity="0.24"/>
+    <ellipse cx="853" cy="211" rx="219" ry="278" fill="url(#gold)" opacity="0.25"/>
+    <g style="animation:breathe 5s ease-in-out -0s infinite">
+      <path d="M973 232h.01M801 272h.01M848 245h.01M472 81h.01M607 230h.01M1075 0h.01M779 147h.01M821 113h.01M767 67h.01M1072 38h.01M671 263h.01M760 92h.01M793 94h.01M848 119h.01M914 125h.01M913 9h.01M1025 221h.01M812 149h.01M812 140h.01M1054 178h.01M555 83h.01M518 218h.01M769 136h.01M640 114h.01M928 51h.01M686 96h.01" stroke="#c2d1eb" stroke-width="1.3" opacity="0.6" fill="none"/>
+    </g>
+    <g style="animation:breathe 6s ease-in-out -2s infinite">
+      <path d="M572 94h.01M1093 152h.01M845 18h.01M474 200h.01M1003 88h.01M591 62h.01M845 199h.01M701 18h.01M1051 179h.01M470 117h.01M834 232h.01M885 156h.01M553 214h.01M490 218h.01M655 49h.01M482 269h.01M938 97h.01M816 147h.01M1043 9h.01M936 263h.01M853 259h.01M797 96h.01M735 206h.01M714 220h.01M1010 72h.01M1051 21h.01" stroke="#65e6ff" stroke-width="1.7" opacity="0.5" fill="none"/>
+    </g>
+    <g style="animation:breathe 7s ease-in-out -4s infinite">
+      <path d="M985 21h.01M625 38h.01M705 130h.01M511 155h.01M980 109h.01M620 228h.01M630 36h.01M695 204h.01M773 184h.01M671 116h.01M693 170h.01M808 262h.01M566 157h.01M847 157h.01M958 44h.01M897 62h.01M523 79h.01M834 108h.01M716 266h.01M1038 233h.01M590 100h.01M1098 17h.01M1091 214h.01M700 224h.01M936 54h.01M765 88h.01" stroke="#ba9bff" stroke-width="2.2" opacity="0.4" fill="none"/>
+    </g>
+    <path d="M-15 219 C198 320 405 215 638 267" stroke="url(#drama)" stroke-width="1" opacity="0.12" fill="none"/>
+    <path d="M-15 228 C198 325 405 220 638 271" stroke="url(#drama)" stroke-width="1" opacity="0.12" fill="none"/>
+    <path d="M-15 237 C198 330 405 225 638 275" stroke="url(#drama)" stroke-width="1" opacity="0.12" fill="none"/>
+    <path d="M-15 246 C198 335 405 230 638 279" stroke="url(#drama)" stroke-width="1" opacity="0.12" fill="none"/>
+    <path d="M-15 255 C198 340 405 235 638 283" stroke="url(#drama)" stroke-width="1" opacity="0.12" fill="none"/>
+    <path d="M-15 264 C198 345 405 240 638 287" stroke="url(#drama)" stroke-width="1" opacity="0.12" fill="none"/>
+    <!-- The animated stage from the Workflows index, enlarged for the full page. -->
+    <g transform="translate(840 15) scale(1.54) translate(-808 0)">
+      <!-- A proscenium frames the lead and cast. -->
+      <path d="M668 143V53C668 -9 948 -9 948 53V143" stroke="url(#drama)" stroke-width="1.4" opacity="0.42" fill="none"/>
+      <path d="M677 143V61C677 -1 939 -1 939 61V143" stroke="url(#drama)" stroke-width="1.4" opacity="0.364" fill="none"/>
+      <path d="M686 143V69C686 7 930 7 930 69V143" stroke="url(#drama)" stroke-width="1.4" opacity="0.308" fill="none"/>
+      <path d="M695 143V77C695 15 921 15 921 77V143" stroke="url(#drama)" stroke-width="1.4" opacity="0.252" fill="none"/>
+      <path d="M659 -15 Q671 42 646 84 T645 173" stroke="#ff876a" stroke-width="1.4" opacity="0.11" fill="none"/>
+      <path d="M664.7 -15 Q676.4 41 647.7 84 T647.8 173" stroke="#ff876a" stroke-width="1.4" opacity="0.131" fill="none"/>
+      <path d="M670.4 -15 Q681.8 40 649.4 84 T650.6 173" stroke="#ff876a" stroke-width="1.4" opacity="0.152" fill="none"/>
+      <path d="M676.1 -15 Q687.2 39 651.1 84 T653.4 173" stroke="#ff876a" stroke-width="1.4" opacity="0.173" fill="none"/>
+      <path d="M681.8 -15 Q692.6 38 652.8 84 T656.2 173" stroke="#ff876a" stroke-width="1.4" opacity="0.194" fill="none"/>
+      <path d="M687.5 -15 Q698 37 654.5 84 T659 173" stroke="#ff876a" stroke-width="1.4" opacity="0.21500000000000002" fill="none"/>
+      <path d="M693.2 -15 Q703.4 36 656.2 84 T661.8 173" stroke="#ff876a" stroke-width="1.4" opacity="0.236" fill="none"/>
+      <path d="M698.9 -15 Q708.8 35 657.9 84 T664.6 173" stroke="#ff876a" stroke-width="1.4" opacity="0.257" fill="none"/>
+      <path d="M704.6 -15 Q714.2 34 659.6 84 T667.4 173" stroke="#ff876a" stroke-width="1.4" opacity="0.278" fill="none"/>
+      <path d="M710.3 -15 Q719.6 33 661.3 84 T670.2 173" stroke="#ff876a" stroke-width="1.4" opacity="0.299" fill="none"/>
+      <path d="M716 -15 Q725 32 663 84 T673 173" stroke="#ff876a" stroke-width="1.4" opacity="0.32" fill="none"/>
+      <path d="M721.7 -15 Q730.4 31 664.7 84 T675.8 173" stroke="#ff876a" stroke-width="1.4" opacity="0.341" fill="none"/>
+      <path d="M727.4 -15 Q735.8 30 666.4 84 T678.6 173" stroke="#ff876a" stroke-width="1.4" opacity="0.362" fill="none"/>
+      <path d="M643 84l30 -10" stroke="#ffc27b" stroke-width="1.7" opacity="0.42" fill="none"/>
+      <path d="M643 88l30 -10" stroke="#ffc27b" stroke-width="1.7" opacity="0.42" fill="none"/>
+      <g transform="translate(1616 0) scale(-1 1)">
+        <path d="M659 -15 Q671 42 646 84 T645 173" stroke="#ff876a" stroke-width="1.4" opacity="0.11" fill="none"/>
+        <path d="M664.7 -15 Q676.4 41 647.7 84 T647.8 173" stroke="#ff876a" stroke-width="1.4" opacity="0.131" fill="none"/>
+        <path d="M670.4 -15 Q681.8 40 649.4 84 T650.6 173" stroke="#ff876a" stroke-width="1.4" opacity="0.152" fill="none"/>
+        <path d="M676.1 -15 Q687.2 39 651.1 84 T653.4 173" stroke="#ff876a" stroke-width="1.4" opacity="0.173" fill="none"/>
+        <path d="M681.8 -15 Q692.6 38 652.8 84 T656.2 173" stroke="#ff876a" stroke-width="1.4" opacity="0.194" fill="none"/>
+        <path d="M687.5 -15 Q698 37 654.5 84 T659 173" stroke="#ff876a" stroke-width="1.4" opacity="0.21500000000000002" fill="none"/>
+        <path d="M693.2 -15 Q703.4 36 656.2 84 T661.8 173" stroke="#ff876a" stroke-width="1.4" opacity="0.236" fill="none"/>
+        <path d="M698.9 -15 Q708.8 35 657.9 84 T664.6 173" stroke="#ff876a" stroke-width="1.4" opacity="0.257" fill="none"/>
+        <path d="M704.6 -15 Q714.2 34 659.6 84 T667.4 173" stroke="#ff876a" stroke-width="1.4" opacity="0.278" fill="none"/>
+        <path d="M710.3 -15 Q719.6 33 661.3 84 T670.2 173" stroke="#ff876a" stroke-width="1.4" opacity="0.299" fill="none"/>
+        <path d="M716 -15 Q725 32 663 84 T673 173" stroke="#ff876a" stroke-width="1.4" opacity="0.32" fill="none"/>
+        <path d="M721.7 -15 Q730.4 31 664.7 84 T675.8 173" stroke="#ff876a" stroke-width="1.4" opacity="0.341" fill="none"/>
+        <path d="M727.4 -15 Q735.8 30 666.4 84 T678.6 173" stroke="#ff876a" stroke-width="1.4" opacity="0.362" fill="none"/>
+        <path d="M643 84l30 -10" stroke="#ffc27b" stroke-width="1.7" opacity="0.42" fill="none"/>
+        <path d="M643 88l30 -10" stroke="#ffc27b" stroke-width="1.7" opacity="0.42" fill="none"/>
+      </g>
+      <ellipse cx="808" cy="143" rx="176" ry="19" fill="#e36772" fill-opacity=".075" stroke="url(#drama)" stroke-opacity=".76"/>
+      <ellipse cx="808" cy="143" rx="155" ry="11" fill="none" stroke="url(#drama)" stroke-opacity=".37"/>
+      <ellipse cx="808" cy="143" rx="146" ry="14" fill="url(#gold)" opacity="0.48"/>
+      <g style="animation:breathe 5.5s ease-in-out -0.0s infinite">
+        <path d="M718 21 H728L877 145 H747Z" stroke="none" stroke-width="0" opacity="0.77" fill="url(#lamp)"/>
+        <ellipse cx="723" cy="21" rx="43" ry="43" fill="url(#gold)" opacity="0.6"/>
+      </g>
+      <circle cx="723" cy="21" r="4" fill="#fff2c9" opacity="1" stroke="none" stroke-width="1"/>
+      <g transform="translate(723 21) scale(0.78)">
+        <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+        <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#f4f8ff" stroke-width="1" opacity="0.95" fill="#f4f8ff"/>
+        <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+      <g style="animation:breathe 5.5s ease-in-out -2.75s infinite">
+        <path d="M888 21 H898L869 145 H739Z" stroke="none" stroke-width="0" opacity="0.77" fill="url(#lamp)"/>
+        <ellipse cx="893" cy="21" rx="43" ry="43" fill="url(#gold)" opacity="0.6"/>
+      </g>
+      <circle cx="893" cy="21" r="4" fill="#fff2c9" opacity="1" stroke="none" stroke-width="1"/>
+      <g transform="translate(893 21) scale(0.78)">
+        <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+        <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#f4f8ff" stroke-width="1" opacity="0.95" fill="#f4f8ff"/>
+        <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+      <path d="M808 83 Q767 57 727 109" stroke="#fee0a9" stroke-width="1.8" opacity="0.4" fill="none" stroke-dasharray="3 6"/>
+      <g stroke-dasharray="14 112" opacity="0" style="animation:fly1 4.3s linear -0s infinite">
+        <path d="M808 83 Q767 57 727 109" stroke="#ffedbf" stroke-width="8.7" opacity="0.17" fill="none"/>
+        <path d="M808 83 Q767 57 727 109" stroke="#ffedbf" stroke-width="3" opacity="1" fill="none"/>
+        <path d="M808 83 Q767 57 727 109" stroke="#f4f8ff" stroke-width="1.4" opacity="0.95" fill="none"/>
+      </g>
+      <g stroke-dasharray="14 112" opacity="0" style="animation:fly2 4.3s linear -0s infinite">
+        <path d="M727 109 Q767 57 808 83" stroke="#ffb895" stroke-width="8.7" opacity="0.17" fill="none"/>
+        <path d="M727 109 Q767 57 808 83" stroke="#ffb895" stroke-width="3" opacity="1" fill="none"/>
+        <path d="M727 109 Q767 57 808 83" stroke="#f4f8ff" stroke-width="1.4" opacity="0.95" fill="none"/>
+      </g>
+      <path d="M808 83 Q848 57 889 109" stroke="#fee0a9" stroke-width="1.8" opacity="0.4" fill="none" stroke-dasharray="3 6"/>
+      <g stroke-dasharray="14 112" opacity="0" style="animation:fly3 4.3s linear -0s infinite">
+        <path d="M808 83 Q848 57 889 109" stroke="#ffedbf" stroke-width="8.7" opacity="0.17" fill="none"/>
+        <path d="M808 83 Q848 57 889 109" stroke="#ffedbf" stroke-width="3" opacity="1" fill="none"/>
+        <path d="M808 83 Q848 57 889 109" stroke="#f4f8ff" stroke-width="1.4" opacity="0.95" fill="none"/>
+      </g>
+      <g stroke-dasharray="14 112" opacity="0" style="animation:fly4 4.3s linear -0s infinite">
+        <path d="M889 109 Q848 57 808 83" stroke="#ffb895" stroke-width="8.7" opacity="0.17" fill="none"/>
+        <path d="M889 109 Q848 57 808 83" stroke="#ffb895" stroke-width="3" opacity="1" fill="none"/>
+        <path d="M889 109 Q848 57 808 83" stroke="#f4f8ff" stroke-width="1.4" opacity="0.95" fill="none"/>
+      </g>
+      <ellipse cx="727" cy="109" rx="34.2" ry="33.6" fill="url(#gold)" opacity="0.33"/>
+      <circle cx="727" cy="109" r="21" fill="#241528" opacity="1" stroke="#ffabb4" stroke-width="1.8"/>
+      <g transform="translate(727 110) scale(0.76)">
+        <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffabb4" stroke-width="2"/>
+        <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffabb4" stroke-width="2.3" opacity="1" fill="none"/>
+        <circle cx="0" cy="-13" r="1.9" fill="#ffabb4" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+      <ellipse cx="889" cy="109" rx="34.2" ry="33.6" fill="url(#gold)" opacity="0.33"/>
+      <circle cx="889" cy="109" r="21" fill="#241528" opacity="1" stroke="#ffabb4" stroke-width="1.8"/>
+      <g transform="translate(889 110) scale(0.76)">
+        <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffabb4" stroke-width="2"/>
+        <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffabb4" stroke-width="2.3" opacity="1" fill="none"/>
+        <circle cx="0" cy="-13" r="1.9" fill="#ffabb4" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+      <ellipse cx="808" cy="82" rx="48.9" ry="48" fill="url(#gold)" opacity="0.33"/>
+      <circle cx="808" cy="82" r="30" fill="#241528" opacity="1" stroke="#ffdd9b" stroke-width="1.8"/>
+      <g transform="translate(808 83) scale(1.08)">
+        <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffdd9b" stroke-width="2"/>
+        <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffdd9b" stroke-width="2.3" opacity="1" fill="none"/>
+        <circle cx="0" cy="-13" r="1.9" fill="#ffdd9b" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+      <g style="animation:breathe 4.3s ease-in-out -0.5s infinite">
+        <g transform="translate(808 35) scale(0.84)">
+          <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+          <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#ffc27b" stroke-width="1" opacity="0.95" fill="#ffc27b"/>
+          <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(48 58) scale(1)">
+      <path d="M0 10 10-8H17L7 10Z" stroke="#ffd689" stroke-width="0.1" opacity="1" fill="#ffd689"/>
+      <path d="M12 10 22-8H29L19 10Z" stroke="#ff99a6" stroke-width="0.1" opacity="1" fill="#ff99a6"/>
+    </g>
+    <text x="92" y="65" font-size="18" font-weight="600" text-anchor="start" fill="#ffdfcd" letter-spacing="3.3" class="mono">CLAUDE BACKSTAGE</text>
+    <!-- Theater Model · Space Grotesk Bold -->
+    <path fill="url(#warm)" d="M56.3 157V112.9H40.8V103.8H81.9V112.9H66.4V157ZM86 157V103.8H95.6V123.9H97Q97.6 122.7 98.9 121.5Q100.1 120.3 102.3 119.5Q104.5 118.7 107.8 118.7Q112.2 118.7 115.5 120.7Q118.8 122.7 120.7 126.3Q122.5 129.8 122.5 134.5V157H112.9V135.3Q112.9 131 110.8 128.9Q108.7 126.8 104.9 126.8Q100.4 126.8 98 129.7Q95.6 132.6 95.6 137.8V157ZM147 158.1Q141.4 158.1 137.1 155.7Q132.8 153.3 130.4 148.9Q128 144.5 128 138.6V137.7Q128 131.8 130.4 127.4Q132.7 123 137 120.6Q141.2 118.2 146.8 118.2Q152.4 118.2 156.5 120.7Q160.6 123.2 162.9 127.6Q165.2 131.9 165.2 137.7V141H137.7Q137.9 144.8 140.6 147.3Q143.4 149.7 147.3 149.7Q151.3 149.7 153.2 148Q155.1 146.2 156.1 144.1L163.9 148.2Q162.9 150.2 160.9 152.5Q158.9 154.8 155.5 156.4Q152.2 158.1 147 158.1ZM137.8 133.8H155.4Q155.1 130.6 152.8 128.6Q150.5 126.6 146.8 126.6Q142.9 126.6 140.6 128.6Q138.3 130.6 137.8 133.8ZM182.4 158.1Q178.4 158.1 175.2 156.7Q172 155.3 170.1 152.6Q168.2 149.9 168.2 146Q168.2 142.1 170.1 139.5Q172 136.9 175.3 135.5Q178.6 134.2 182.8 134.2H193.2V132.1Q193.2 129.4 191.5 127.7Q189.8 126 186.2 126Q182.6 126 180.9 127.6Q179.1 129.3 178.6 131.8L169.8 128.9Q170.7 126 172.7 123.6Q174.7 121.2 178.1 119.7Q181.5 118.2 186.3 118.2Q193.8 118.2 198.1 122Q202.4 125.7 202.4 132.8V146.8Q202.4 149.1 204.6 149.1H207.6V157H201.2Q198.4 157 196.6 155.6Q194.8 154.3 194.8 152V151.9H193.3Q193 152.8 192 154.3Q190.9 155.8 188.6 156.9Q186.3 158.1 182.4 158.1ZM184.1 150.3Q188.1 150.3 190.6 148.1Q193.2 145.8 193.2 142.1V141.3H183.5Q180.9 141.3 179.3 142.5Q177.8 143.6 177.8 145.7Q177.8 147.7 179.4 149Q181 150.3 184.1 150.3ZM226 157Q222.3 157 220 154.7Q217.7 152.4 217.7 148.5V127.2H208.3V119.3H217.7V107.6H227.3V119.3H237.6V127.2H227.3V146.8Q227.3 149.1 229.4 149.1H236.7V157ZM260.4 158.1Q254.8 158.1 250.5 155.7Q246.2 153.3 243.8 148.9Q241.4 144.5 241.4 138.6V137.7Q241.4 131.8 243.8 127.4Q246.1 123 250.4 120.6Q254.7 118.2 260.3 118.2Q265.8 118.2 269.9 120.7Q274 123.2 276.3 127.6Q278.6 131.9 278.6 137.7V141H251.2Q251.3 144.8 254.1 147.3Q256.8 149.7 260.7 149.7Q264.8 149.7 266.7 148Q268.6 146.2 269.6 144.1L277.4 148.2Q276.3 150.2 274.3 152.5Q272.3 154.8 268.9 156.4Q265.6 158.1 260.4 158.1ZM251.2 133.8H268.9Q268.6 130.6 266.2 128.6Q263.9 126.6 260.2 126.6Q256.3 126.6 254.1 128.6Q251.8 130.6 251.2 133.8ZM284.1 157V119.3H293.5V123.6H294.9Q295.7 121.3 297.7 120.2Q299.6 119.2 302.2 119.2H306.8V127.7H302Q298.4 127.7 296 129.6Q293.7 131.5 293.7 135.6V157ZM327.2 157V103.8H345.8L355 150.2H356.4L365.6 103.8H384.2V157H374.5V111.2H373.1L364 157H347.4L338.3 111.2H336.9V157ZM409.5 158.1Q403.9 158.1 399.4 155.8Q394.9 153.5 392.3 149.2Q389.7 144.8 389.7 138.8V137.5Q389.7 131.5 392.3 127.1Q394.9 122.8 399.4 120.5Q403.9 118.2 409.5 118.2Q415.1 118.2 419.6 120.5Q424.1 122.8 426.7 127.1Q429.2 131.5 429.2 137.5V138.8Q429.2 144.8 426.7 149.2Q424.1 153.5 419.6 155.8Q415.1 158.1 409.5 158.1ZM409.5 149.6Q413.9 149.6 416.8 146.7Q419.7 143.9 419.7 138.5V137.8Q419.7 132.5 416.8 129.6Q414 126.8 409.5 126.8Q405.1 126.8 402.2 129.6Q399.3 132.5 399.3 137.8V138.5Q399.3 143.9 402.2 146.7Q405.1 149.6 409.5 149.6ZM450.3 158.1Q445.8 158.1 441.9 155.8Q437.9 153.6 435.6 149.2Q433.2 144.9 433.2 138.8V137.5Q433.2 131.4 435.6 127.1Q437.9 122.7 441.8 120.5Q445.7 118.2 450.3 118.2Q453.7 118.2 456 119Q458.3 119.8 459.8 121.1Q461.2 122.3 462 123.6H463.3V103.8H472.9V157H463.5V152.4H462.1Q460.8 154.6 458.1 156.3Q455.4 158.1 450.3 158.1ZM453.1 149.7Q457.6 149.7 460.5 146.9Q463.5 144 463.5 138.5V137.8Q463.5 132.3 460.6 129.4Q457.6 126.6 453.1 126.6Q448.7 126.6 445.8 129.4Q442.8 132.3 442.8 137.8V138.5Q442.8 144 445.8 146.9Q448.7 149.7 453.1 149.7ZM497.7 158.1Q492.1 158.1 487.8 155.7Q483.5 153.3 481.1 148.9Q478.7 144.5 478.7 138.6V137.7Q478.7 131.8 481.1 127.4Q483.4 123 487.7 120.6Q491.9 118.2 497.6 118.2Q503.1 118.2 507.2 120.7Q511.3 123.2 513.6 127.6Q515.9 131.9 515.9 137.7V141H488.4Q488.6 144.8 491.3 147.3Q494.1 149.7 498 149.7Q502.1 149.7 504 148Q505.9 146.2 506.8 144.1L514.7 148.2Q513.6 150.2 511.6 152.5Q509.6 154.8 506.2 156.4Q502.9 158.1 497.7 158.1ZM488.5 133.8H506.2Q505.9 130.6 503.5 128.6Q501.2 126.6 497.5 126.6Q493.6 126.6 491.3 128.6Q489.1 130.6 488.5 133.8ZM521.4 157V103.8H531V157Z"/>
+    <text x="47" y="216" font-size="36" font-weight="400" text-anchor="start" fill="#fff1ee" letter-spacing="-0.8">How agents collaborate.</text>
+  </g>
+  <rect x="1" y="1" width="1118" height="280" rx="21" fill="none" opacity="1" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>
