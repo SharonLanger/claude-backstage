@@ -328,8 +328,13 @@ button,.gold,.ghost,.quiet,.ico{justify-content:center;gap:9px}
 h1,h2,h3,h4{font-family:var(--heading);font-weight:700;text-wrap:balance;line-height:1.13;letter-spacing:-.043em}
 h1{font-size:clamp(52px,5.65vw,82px);line-height:1.005;letter-spacing:-.064em}
 h1 span{color:var(--gold);background:linear-gradient(115deg,#ffe8be,#ffc386 60%,#ffaf93);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.lead p,.dek{color:var(--sub);font-size:clamp(16px,1.24vw,18px);line-height:1.67;letter-spacing:-.24px}
-.lead p{margin:24px 0 28px;max-width:510px}.lead strong{color:#f1eee7}.actions{gap:14px;flex-wrap:wrap}.actions a{min-height:50px;padding:0 21px;font-size:15px}
+.production-use{position:relative;max-width:505px;margin:26px 0 15px;padding-left:17px;font-size:clamp(18px,1.64vw,22px);font-weight:700;line-height:1.43;letter-spacing:-.026em}
+.production-use::before{content:"";position:absolute;left:0;top:.21em;bottom:.21em;width:3px;border-radius:2px;background:var(--mint)}
+.production-use strong{color:var(--mint)}
+.skill-summary{max-width:453px;margin-bottom:26px;color:var(--sub);font-size:clamp(15px,1.19vw,17px);line-height:1.59;letter-spacing:-.24px}
+.skill-summary strong{color:#f1eee7}
+.dek{color:var(--sub);font-size:clamp(16px,1.24vw,18px);line-height:1.67;letter-spacing:-.24px}
+.actions{gap:14px;flex-wrap:wrap}.actions a{min-height:50px;padding:0 21px;font-size:15px}
 .byline{margin-top:24px;gap:11px;color:var(--muted);font-size:13px}.byline span{width:3px;height:3px;border-radius:50%;background:#918882}code{font-family:var(--mono);font-size:.92em;overflow-wrap:anywhere}
 #theater{margin:-20px -7% -18px -3%}#theater>svg{width:100%;height:auto}
 .stats{border-top:1px solid #c4c9ee29;padding:29px 0 33px;justify-content:space-around}.stats>div{color:var(--sub);justify-content:center;flex:1;font-size:14px;gap:10px;letter-spacing:-.18px}.stats>div+div{border-left:1px solid #adc9e028}.stats b{font:700 27px/1.15 var(--heading);color:var(--fg)}.stats i{color:var(--gold);margin-right:6px}.stats i svg{font-size:24px}.stats>div:nth-child(2) i{color:var(--sky)}.stats>div:nth-child(3) i{color:var(--lilac)}
@@ -442,7 +447,7 @@ html.still,html.still *{animation:none!important;transition:none!important;scrol
 }
 @media(max-width:960px){
  .pair{grid-template-columns:1fr}#narrator{min-height:auto}.detail{padding:24px}.node{font-size:14px}.node.small{font-size:12px}.node small{font-size:10px}
- .splash{min-height:0}.actions{gap:9px}.actions a{font-size:13px;padding:0 12px}.lead p{font-size:15px}
+ .splash{min-height:0}.actions{gap:9px}.actions a{font-size:13px;padding:0 12px}
  .stats>div{font-size:12px;gap:6px}.stats i svg{font-size:20px}
  .guardgrid article{padding:20px;gap:12px}.actorlist{display:grid;grid-template-columns:1fr 1fr;gap:14px}.actorlist h5{margin-top:0}
  #actor .switcher{width:280px}.navtools{margin-left:0}.nav>.wrap{gap:12px}.brand{font-size:18px}nav{gap:12px}
@@ -453,7 +458,7 @@ html.still,html.still *{animation:none!important;transition:none!important;scrol
  :root{--nav:96px;--pad:22px}
  .nav>.wrap{display:grid;grid-template-columns:1fr auto;grid-template-rows:54px 42px;gap:0}nav{grid-row:2;grid-column:1/-1;width:100%;justify-content:space-between;margin:0}nav a{font-size:12px}.navtools{gap:6px}
  .splash{display:flex;flex-direction:column;align-items:stretch;padding:42px 0 14px}
- .lead p{max-width:570px;margin:18px 0 22px}.lead h1{font-size:clamp(44px,8.3vw,62px)}.lead h1 span br{display:none}.lead h1 span br:after{content:" "}
+ .lead h1{font-size:clamp(44px,8.3vw,62px)}.lead h1 span br{display:none}.lead h1 span br:after{content:" "}
  .lead h1 span{white-space:normal}.actions a{padding:0 16px;font-size:14px}.byline{margin-top:17px}
  #theater{max-width:510px;width:99%;margin:-14px auto -8px}
  .stats{display:grid;grid-template-columns:1fr 1fr;padding:19px 0 24px;gap:17px 4px}.stats>div{justify-content:flex-start;font-size:13px;gap:9px}.stats>div+div{border:none}.stats b{font-size:21px}
@@ -465,7 +470,9 @@ html.still,html.still *{animation:none!important;transition:none!important;scrol
  :root{--pad:16px}
  .kicker,.eyeline{font-size:11px;gap:10px}.kicker b,.eyeline b{width:24px}
  .lead h1{font-size:clamp(40px,10.8vw,56px);line-height:1.035}.lead h1 span br{display:block}
- .lead p,.dek{font-size:15px;line-height:1.6}.actions a{font-size:13px;min-height:45px;gap:6px;padding:0 12px}
+ .production-use{font-size:17px;line-height:1.44;padding-left:14px;margin:20px 0 14px}
+ .skill-summary{font-size:14px;margin-bottom:21px}
+ .dek{font-size:15px;line-height:1.6}.actions a{font-size:13px;min-height:45px;gap:6px;padding:0 12px}
  .brand{font-size:17px;gap:7px}.brand svg{width:21px}.quiet{font-size:12px;min-height:35px;gap:7px;padding:0 9px}.navtools{gap:4px}
  .byline{font-size:12px;gap:8px}.byline code{font-size:11px}#theater{width:109%;max-width:500px;margin:-6px -4.5% -8px}
  .stats{gap:16px 7px;grid-template-columns:.92fr 1.08fr}.stats>div{font-size:12px;gap:7px;letter-spacing:-.25px}.stats i svg{font-size:18px}
@@ -488,6 +495,8 @@ html.still,html.still *{animation:none!important;transition:none!important;scrol
  .slidebar{gap:6px}.slidebar button{padding:6px}#slidecounter{font-size:10px;letter-spacing:.04em}
 }
 @media(max-width:375px){.actions a{padding:0 9px;font-size:12px}.brand{font-size:15px}.stats>div{font-size:11px}.stats{gap:13px 5px}.node.corner .glyph{display:none}.corner small{font-size:8px}.node.corner{font-size:10px}.bar .key{font-size:9px}.loopkey{font-size:9px}.multi .zoom button{width:27px}.multi .quiet{font-size:11px}.multi .quiet i{display:none}}
+
+@media(max-width:359px){.production-use br{display:none}.production-use{text-wrap:balance}}
 
 @supports not (background:color-mix(in srgb,red,blue)){
  .bar .fill{background:linear-gradient(var(--tone),#24344c)}
@@ -567,7 +576,8 @@ html.still,html.still *{animation:none!important;transition:none!important;scrol
 <div class="lead">
 <div class="kicker"><b></b>Production case study</div>
 <h1>How I built a<br><span>multi-agent <br>orchestrator</span></h1>
-<p>I used agents to build <strong>sl-blueprint-run</strong>, my go-to Claude Code skill for shipping features to production over the past six months. It runs one agent or a parallel team per phase, checks their work at checkpoints and can resume an interrupted run.</p>
+<p class="production-use">For the past <strong>six months</strong>, I’ve used<br> the skill I built through this process to<br> <strong>ship real features to production.</strong></p>
+<p class="skill-summary"><strong>sl-blueprint-run</strong> is a Claude Code skill that runs one agent or a parallel team per phase, checks their work at checkpoints and can resume an interrupted run.</p>
 <div class="actions"><a href="#loop" class="gold"><i data-icon="play"></i>Watch the workflow</a><a href="#cast" class="ghost">Meet the cast<i data-icon="down"></i></a></div>
 <div class="byline">By Sharon Langer <span></span> <code>multi_agent_runner</code></div>
 </div>
