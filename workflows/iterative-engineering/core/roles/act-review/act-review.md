@@ -81,7 +81,7 @@ Note: The review TAGS findings with these categories. The Synthesis Agent CLASSI
 | Checklist template | `skill-review/resources/checklist-template.md` | Template for generating milestone-specific checklists (D5, D7 additions, protocols, D8 additions) | Review Skill Agent (to generate milestone checklist) |
 | Scoring criteria | `skill-review/resources/criteria.md` | Universal rubric: 0-10 per dimension with calibration anchors, verdict rules, delta acceptance rules | Dimension Reviewers, Synthesis Agent |
 | Tasks definition | `skill-review/tasks.md` | Full review process definition (procedure, triggers, limits) | Review Skill Agent |
-| Anti-patterns catalog | `harness-core/skill-review/resources/anti-patterns.md` (sections 5-7) | Pattern IDs for findings (X1-X5, H1-H8, M1-M7) | Dimension Reviewers |
+| Anti-patterns catalog | `core/skill-review/resources/anti-patterns.md` (sections 5-7) | Pattern IDs for findings (X1-X5, H1-H8, M1-M7) | Dimension Reviewers |
 
 ---
 
@@ -94,7 +94,7 @@ Note: The review TAGS findings with these categories. The Synthesis Agent CLASSI
 | Milestone checklist | `skill-review/<milestone>/checklist-milestone.md` |
 | Scoring criteria | `skill-review/resources/criteria.md` |
 | Review task definition | `skill-review/tasks.md` |
-| Anti-patterns | `harness-core/skill-review/resources/anti-patterns.md` |
+| Anti-patterns | `core/skill-review/resources/anti-patterns.md` |
 | Previous review (if any) | `skill-review/<milestone>/review-<N-1>/results.md` |
 
 ---

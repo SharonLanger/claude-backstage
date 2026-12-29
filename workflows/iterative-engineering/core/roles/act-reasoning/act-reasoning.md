@@ -72,7 +72,7 @@ Reasoner (Lead)
 | Output | Location |
 |--------|----------|
 | Decision file | `decisions/decision-<run-ID>.md` |
-| Fix instructions | `harness-core/skill/fix-NN-*.md` |
+| Fix instructions | `core/skill/fix-NN-*.md` |
 | Suggested tests (optional) | Section within fix instructions |
 
 ---

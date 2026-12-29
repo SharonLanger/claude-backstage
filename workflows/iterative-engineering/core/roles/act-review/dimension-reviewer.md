@@ -30,7 +30,7 @@ You are a Dimension Reviewer — a cast member of `act-review`. You evaluate a s
 - Read your assigned dimension's criteria from `skill-review/resources/criteria.md`
 - Read the universal checklist items for your dimension from `skill-review/resources/checklist-universal.md`
 - Read the milestone checklist items (if applicable: D5, D7, D8) from `skill-review/<milestone>/checklist-milestone.md`
-- Read anti-pattern catalog from `harness-core/skill-review/resources/anti-patterns.md` (sections 5-7)
+- Read anti-pattern catalog from `core/skill-review/resources/anti-patterns.md` (sections 5-7)
 - Write your findings to the designated output file
 - Score your dimension 0-10 with justification
 - Identify specific anti-patterns by ID (X1-X5, H1-H8, M1-M7)
@@ -53,7 +53,7 @@ You are a Dimension Reviewer — a cast member of `act-review`. You evaluate a s
 | Scoring criteria | `skill-review/resources/criteria.md` | Always — contains calibration anchors and per-dimension scoring guidance |
 | Universal checklist | `skill-review/resources/checklist-universal.md` | Always — contains the fixed checks for your dimension |
 | Milestone checklist | `skill-review/<milestone>/checklist-milestone.md` | If your dimension is D5, D7, or D8 — contains milestone-specific checks |
-| Anti-patterns | `harness-core/skill-review/resources/anti-patterns.md` (sections 5-7) | Always — reference pattern IDs for findings |
+| Anti-patterns | `core/skill-review/resources/anti-patterns.md` (sections 5-7) | Always — reference pattern IDs for findings |
 
 ---
 

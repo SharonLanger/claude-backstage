@@ -49,7 +49,7 @@ The Review Skill Agent reads these before spawning cast:
 | Universal checklist | `skill-review/checklist-universal.md` | Fixed structural/quality checks |
 | Milestone checklist | `skill-review/<milestone>/checklist-milestone.md` | Scope-specific completeness + restriction checks |
 | Scoring criteria | `skill-review/criteria.md` | Universal rubric (0-10 per dimension) with calibration anchors |
-| Anti-patterns catalog | `harness-core/skill-review/resources/anti-patterns.md` (sections 5-7) | Pattern IDs for findings |
+| Anti-patterns catalog | `core/skill-review/resources/anti-patterns.md` (sections 5-7) | Pattern IDs for findings |
 | Delta acceptance rules | `iteration-guide.md` section "Delta Acceptance Rules" | Thresholds for fix classification |
 | Previous review results (if any) | `skill-review/<milestone>/review-<N-1>/results.md` | For delta/regression detection |
 

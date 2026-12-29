@@ -1,4 +1,4 @@
-# Multi-Agent Runner — Production Guide
+# Iterative Engineering — Production Guide
 
 Iteratively develop and test the `example-skill` skill using structured milestones, automated testing, and review cycles.
 
@@ -47,7 +47,7 @@ This project uses a theater metaphor for its multi-agent structure:
 
 | Term | Meaning |
 |------|---------|
-| **Theater** | The entire multi_agent_runner repo |
+| **Theater** | The Iterative Engineering workflow in Claude Backstage |
 | **Director** | the Director — approves gates, makes all final decisions |
 | **Main Agent** | The session-level Claude agent that the Director interacts with. It spawns Lead actors as sub-agents and coordinates the iteration cycle. |
 | **Act** | A group of actors collaborating on one job (e.g., running tests) |
@@ -110,7 +110,7 @@ Files are the interface between actors. Prompts are 1-2 sentences max.
 ### Relationship to the Theater
 
 ```
-Theater (multi_agent_runner)
+Theater (Iterative Engineering)
 └── Director: the Director — gates, decisions, test approval
     └── Main Agent (session Claude) — spawns Leads, coordinates iteration
         ├── act-test-runner    → Runner Agent (Lead) → spawns cast
@@ -187,7 +187,7 @@ When deciding what to fix, in this order:
 ## Project Structure
 
 ```text
-harness-core/
+core/
 ├── README.md                    ← this file (production guide)
 ├── iteration-guide.md           ← iteration lifecycle, versioning, review rules
 ├── iteration-status.md          ← mock: current iteration state, what's next, cycle diagram
@@ -203,7 +203,7 @@ harness-core/
 │   ├── runner-guide.md          ← full test run procedure (5 phases)
 │   ├── test-rules.md            ← assertion format, results format, categories
 │   ├── report-rules.md          ← 3 report output files, reporter agent rules
-│   ├── m1-mono-phase-skill/     ← milestone 1
+│   └── m1-example/              ← example milestone
 └── skill-review/
     └── m1/                      ← review criteria, dimensions, checklists, results
 ```

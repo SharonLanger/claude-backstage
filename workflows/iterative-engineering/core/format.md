@@ -170,7 +170,7 @@ workspace/
 ├── skill/                ← the mock skill
 ├── implementation/
 │   ├── README.md         ← milestones & steps
-│   ├── m1-mono-phase-skill/
+│   ├── m1-example/
 │   │   ├── README.md
 │   │   └── test.md
 │   └── m2-phase-type-logs/

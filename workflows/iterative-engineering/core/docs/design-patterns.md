@@ -38,7 +38,7 @@ Reframes the problem from "write a better prompt" to "design the information env
 
 https://openai.com/index/harness-engineering/
 
-Describes how OpenAI built the execution environment around Codex — not the model itself, but everything surrounding it: file access, tool invocation, test execution, structured feedback. The central insight: **the harness matters more than the model.** A well-engineered environment (files, tests, gates, structured outputs) makes an average model effective, while a poorly-engineered one makes a great model unreliable. This scaffold is a direct application of that principle — the 54 files in `harness-core/` are the harness.
+Describes how OpenAI built the execution environment around Codex — not the model itself, but everything surrounding it: file access, tool invocation, test execution, structured feedback. The central insight: **the harness matters more than the model.** A well-engineered environment (files, tests, gates, structured outputs) makes an average model effective, while a poorly-engineered one makes a great model unreliable. Iterative Engineering applies that principle through the roles, tests, and review rules in `core/`.
 
 Key findings from the Codex project:
 

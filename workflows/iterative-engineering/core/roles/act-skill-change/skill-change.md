@@ -31,7 +31,7 @@ You are the Skill-Change-Agent — the lead of `act-skill-change`. You are the s
 - Create version backups (`backups/V<N>/`)
 - Create sub-versions for exploratory fixes (V<N>.1, V<N>.2, V<N>.3)
 - Spawn Backup Agent to handle version copying
-- Read fix instruction files from `harness-core/skill/<milestone>-round-<N>/` — this is your input interface
+- Read fix instruction files from `core/skill/<milestone>-round-<N>/` — this is your input interface
 - Read test results and review findings (to understand context)
 - Read any project file for context
 
@@ -50,7 +50,7 @@ You are the Skill-Change-Agent — the lead of `act-skill-change`. You are the s
 
 Your fix instructions come from a round-specific subfolder:
 ```
-harness-core/skill/<milestone>-round-<N>/
+core/skill/<milestone>-round-<N>/
 ```
 
 Each iteration round gets its own subfolder (e.g., `skill/m3-round-1/`, `skill/m3-round-2/`). When invoked, you'll be told which round folder to read. Each file there describes one fix: problem, root cause, suggested change, acceptance criteria. The Reasoner (or the Director) writes them.

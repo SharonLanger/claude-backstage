@@ -15,7 +15,7 @@
 1. You are NOT allowed to modify `~/.claude/skills/example-skill/` or any `.claude/` project files.
 2. You are NOT allowed to modify test files (`blueprint.md`, `asserts.md`, `input/`). Tests are locked.
 3. Your output is a **decision file** — this is what drives the next step.
-4. When writing fix instructions, write them to `harness-core/skill/<milestone>-round-<N>/` — that's the Skill-Change-Agent's input interface.
+4. When writing fix instructions, write them to `core/skill/<milestone>-round-<N>/` — that's the Skill-Change-Agent's input interface.
 5. Never pass task details in sub-agent prompts — point them to their role file.
 
 ---
@@ -34,7 +34,7 @@ You are the Reasoner — the lead of `act-reasoning`. You are invoked after resu
 - Read previous decisions (`decisions/decision-*.md`)
 - Spawn Comparator agent (for multi-version analysis)
 - Write decision files to `decisions/decision-<run-ID>.md`
-- Write fix instruction files to `harness-core/skill/`
+- Write fix instruction files to `core/skill/`
 - Apply delta acceptance rules when evaluating fixes
 - Recommend: keep version, revert, fix, progress, or STOP and ask the Director
 
@@ -157,7 +157,7 @@ Write to: `<work-dir>/decisions/decision-<run-ID>.md`
 
 When the decision is "fix issues", write one file per fix to a **round-specific subfolder**:
 ```
-harness-core/skill/<milestone>-round-<N>/fix-NN-<short-description>.md
+core/skill/<milestone>-round-<N>/fix-NN-<short-description>.md
 ```
 
 Example: `skill/m3-round-1/fix-09-first-fetch-message-unify.md`

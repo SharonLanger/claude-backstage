@@ -14,7 +14,7 @@ Instructions and tools for specific tasks, with setup guides and examples.
 Processes for coordinating agents and developing skills through repeatable stages.
 
 - [Theater Model](workflows/theater-model/README.md) — How agents collaborate.
-- [Iterative Engineering](workflows/iteration-harness/README.md) — How agents build and improve.
+- [Iterative Engineering](workflows/iterative-engineering/README.md) — How agents build and improve.
 
 ## 🛠️ [Scripts](scripts/README.md)
 

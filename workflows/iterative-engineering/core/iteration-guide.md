@@ -162,7 +162,7 @@ Review criteria inputs:
 - Criteria: skill-review/<milestone>/criteria.md
 - Checklist: skill-review/<milestone>/checklist.md
 - Dimensions: skill-review/<milestone>/dimensions.md
-- Anti-patterns: harness-core/skill-review/resources/anti-patterns.md
+- Anti-patterns: core/skill-review/resources/anti-patterns.md
 ```
 
 ### Review Output

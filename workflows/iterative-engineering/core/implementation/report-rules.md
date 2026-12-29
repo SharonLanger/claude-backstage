@@ -52,7 +52,7 @@ Agent(
   prompt: """
 You are writing the test suite reports for a completed example-skill test run.
 
-Rules file: harness-core/implementation/report-rules.md
+Rules file: core/implementation/report-rules.md
 Run path: <MILESTONE>/tests/runs/<RUN_ID>/
 Results path: <MILESTONE>/results/
 Milestone: M<N> — <milestone name>

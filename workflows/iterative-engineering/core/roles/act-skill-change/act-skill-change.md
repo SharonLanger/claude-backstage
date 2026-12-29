@@ -44,7 +44,7 @@ Skill-Change-Agent (Lead)
 
 | Input | Source |
 |-------|--------|
-| Fix instructions | `harness-core/skill/<milestone>-round-<N>/fix-NN-*.md` |
+| Fix instructions | `core/skill/<milestone>-round-<N>/fix-NN-*.md` |
 | Skill source | `~/.claude/skills/example-skill/` |
 | Version history | `~/.claude/skills/example-skill/backups/version-log.md` |
 

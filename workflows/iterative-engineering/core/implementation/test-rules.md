@@ -198,7 +198,7 @@ Second line (if any log assertions were advisory):
 
 ## Milestone Scoping
 
-- Tests belong to a milestone (e.g., `m1-mono-phase-skill/tests/`)
+- Tests belong to a milestone (e.g., `m1-example/tests/`)
 - The runner targets one milestone at a time
 - Run artifacts live under `<milestone>/tests/runs/run-NN/`
 - After moving to the next milestone, previous milestone tests are historical — not re-run

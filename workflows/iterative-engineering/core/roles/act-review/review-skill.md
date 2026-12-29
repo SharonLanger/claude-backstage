@@ -30,7 +30,7 @@ You are the Review Skill Agent — the lead of `act-review`. After tests pass on
 - Read the full skill source (`~/.claude/skills/example-skill/`)
 - Read review criteria (`skill-review/resources/criteria.md`, `skill-review/resources/checklist-universal.md`)
 - Read or generate milestone checklist (`skill-review/<milestone>/checklist-milestone.md`)
-- Read the Skill-of-Skills reference (`harness-core/skill-review/resources/anti-patterns.md`)
+- Read the Skill-of-Skills reference (`core/skill-review/resources/anti-patterns.md`)
 - Spawn Dimension Reviewers (one per dimension D1-D8)
 - Spawn Protocol Verifier (one, checks inter-actor protocols)
 - Spawn Synthesis Agent (one, combines all findings)
@@ -147,7 +147,7 @@ These files define WHAT to review and HOW to score:
 | Checklist template | `skill-review/resources/checklist-template.md` | Template for generating milestone-specific checklists. Copy to `skill-review/<milestone>/checklist-milestone.md` and fill in. |
 | Scoring criteria | `skill-review/resources/criteria.md` | Universal rubric (0-10 per dimension with calibration anchors, verdict determination, delta rules). Use as-is. |
 | Milestone checklist | `skill-review/<milestone>/checklist-milestone.md` | Generated per milestone — D5 scenarios, D7 restriction cross-checks, protocol checks, D8 extensibility. |
-| Anti-patterns | `harness-core/skill-review/resources/anti-patterns.md` (sections 5-7) | Anti-patterns catalog, priority framework |
+| Anti-patterns | `core/skill-review/resources/anti-patterns.md` (sections 5-7) | Anti-patterns catalog, priority framework |
 
 ### If `checklist-milestone.md` does not exist
 

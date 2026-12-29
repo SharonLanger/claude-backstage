@@ -174,4 +174,4 @@ The principle: small improvements that are not correctness-related cost more ris
 | Fix instruction files (input for skill-change) | `skill/` |
 | Decision files (output from reasoner) | `decisions/` |
 
-All paths are relative to `harness-core/`.
+All paths are relative to `core/`.

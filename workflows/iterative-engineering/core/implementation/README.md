@@ -86,11 +86,9 @@ See [`report-rules.md`](report-rules.md) for how test reports must be generated 
 
 ## Milestones
 
-### M1 — Mono Phase Skill
+### M1 — Example milestone
 
-Create the skill with only the mono phase type. One phase, one agent, end-to-end: blueprint → main planner → orchestrator → mono agent → output. Includes logging from day one.
-
-**Folder:** `m1-mono-phase-skill/`
+The [`m1-example/` milestone](m1-example/README.md) includes a single-phase scenario and a multi-phase scenario. Use the supplied mock results to follow a failure, a fix, and a rerun.
 
 ---
 
