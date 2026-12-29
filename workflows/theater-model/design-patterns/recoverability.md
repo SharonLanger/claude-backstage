@@ -1,35 +1,37 @@
-# Recoverability — Bounded Failure, Structured Recovery, Zero Re-Work
+# Recoverability
 
-Every failure mode has a defined exit: retry with feedback, retry with fresh context, or escalate to the human. No infinite loops. No silent failures. No full restarts. The checkpoint file (`progress.md`) means recovery never re-does completed work.
+A failed check and an interrupted session call for different responses. The Stage Manager uses `progress.md` and the verification reports to decide what to do next.
 
-## Why this matters
+## When a check fails
 
-Long multi-agent tasks are inherently fragile. A 5-Act Play where Act 4 fails should not re-run Acts 1–3. Bounded retries prevent runaway cost. Structured escalation gives the human only the failures the system couldn't resolve — high signal, no noise. Every retry gets a fresh context, breaking the failure cycle when accumulated errors are the root cause.
+Suppose the Director approves two fixes and the Lead delivers only one. The Checklist Agent reports the omission. The Stage Manager sends the **same Lead** back to correct it, then calls a **fresh Checklist Agent** to repeat the full checklist. [See the recorded attempts](../model/execution/examples.md).
 
-The human's trust in the system depends on predictable failure behavior. "It tried twice, then asked me" is trustworthy. "It looped for 20 minutes and produced garbage" is not.
+The Lead gets at most two retries per Act per Run. If the Lead is unavailable, a replacement needs enough information to continue. The Stage Manager asks the Director when retries run out, the cause is unclear, an earlier Act is at fault or the correction needs a change of scope or permissions.
 
-## How the model achieves this
+A [documented exception](../model/guidelines/exception-guidelines.md) preserves the failed verdict. Only the Director can approve a Gate.
 
-Each Act has a hard cap of 2 retries. `progress.md` persists state at each Act boundary so resume never re-does completed work. Each retry spawns a fresh agent — no accumulated errors polluting the new attempt. When budget is exhausted, the human gets a structured handoff: what was tried, what failed, what's needed.
+## After an interruption
 
-GATEs are hard stops requiring human approval. The Checklist Agent re-checks work in a separate context with no confirmation bias. Each Act defines exit criteria that must be met with evidence before completion is claimed.
+The Stage Manager checks the saved state and linked evidence, then resumes at the last confirmed step. If the outcome is uncertain, the Stage Manager asks the Director before repeating work. An interruption alone consumes no retry.
+
+[Read the recovery rules](../model/execution/recovery.md)
 
 ## Patterns implemented
 
 | Pattern | Family | How the Theater Model applies it |
 |---------|--------|----------------------------------|
-| [Bounded Retry](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/agent-patterns.html) | I — Reliability & Recovery | Hard cap of 2 retries per Act per Run. Guarantees loop termination. Forces explicit escalation at cap. |
-| [Checkpoint and Resume](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) | I — Reliability & Recovery | `progress.md` persists state at each Act boundary. On failure, resume from last completed Act. Works across session boundaries. |
-| [Fresh-Context Retry](https://www.anthropic.com/engineering/building-effective-agents) | I — Reliability & Recovery | Each retry spawns a fresh agent — no accumulated errors or failure history. Paired with checkpoint to preserve completed work. |
-| [Human Escalation](https://www.anthropic.com/engineering/building-effective-agents) | I — Reliability & Recovery | Structured handoff: what was tried, what failed, what's needed. The consolidated folder makes the human's job tractable. |
-| [Human-in-the-Loop Checkpoint](https://www.anthropic.com/engineering/building-effective-agents) | K — Human Control | GATEs are hard stops. The agent carries no implicit authority to proceed. Every checkpoint creates an audit record. |
-| [High-Risk Action Gate](https://www.anthropic.com/engineering/building-effective-agents) | K — Human Control | Certain Acts can be marked as high-risk. The Director enforces a gate before they proceed. |
-| [Failure-Threshold Escalation](https://www.anthropic.com/engineering/building-effective-agents) | K — Human Control | When budget is exhausted, escalation surfaces only failures the system couldn't resolve. |
-| [Independent Verifier](https://www.anthropic.com/engineering/building-effective-agents) | D — Verification & Evaluation | The Checklist Agent re-checks work in a separate context — no confirmation bias. Sees only the output and criteria. |
-| [Evidence-Based Completion](https://www.anthropic.com/engineering/building-effective-agents) | D — Verification & Evaluation | Each Act defines exit criteria. The Checklist Agent checks that required artifacts exist. No completion claim without evidence. |
-| [State Machine](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) | L — Memory & State | The Play defines a fixed state machine with legal transitions. Invalid transitions are structurally prevented. |
-| [Maker-Checker](https://www.anthropic.com/engineering/building-effective-agents) | C — Orchestration | Cast member = maker. Checklist Agent = checker. No output is committed unless the checker has passed it. |
-| [Programmatic Gate](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/agent-patterns.html) | H — Deterministic Control | Checklist gates run deterministic checks that cannot be bypassed by model output. GATEs are hard stops enforced by the Director. |
-| [P4 — Separate Generation From Verification](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) | Principle | Cast members generate. Checklist Agent verifies. Director reviews at GATEs. Three structurally independent verification layers. |
-| [Minimal-Context Handoff](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | E — Context Engineering | Between Acts, only the result is passed — not the journey. The next agent's context starts clean. |
-| [Artifact-Based Handoff](https://www.anthropic.com/engineering/building-effective-agents) | E — Context Engineering | `progress.md` is the typed artifact between Acts. The Checklist Agent validates artifacts before the next Act begins. |
+| [Bounded Retry](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/agent-patterns.html) | I — Reliability & Recovery | The Lead gets an initial attempt and up to two corrective attempts per Act per Run. |
+| [Checkpoint and Resume](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) | I — Reliability & Recovery | The Stage Manager checks `progress.md` and linked evidence before resuming. |
+| [Fresh verification on retry](https://www.anthropic.com/engineering/building-effective-agents) | I — Reliability & Recovery | The Lead normally retains context for the correction. A fresh Checklist Agent then reruns all checks, including those that passed. |
+| [Human Escalation](https://www.anthropic.com/engineering/building-effective-agents) | I — Reliability & Recovery | The Stage Manager shares the attempts, evidence and decision the Director needs to make. |
+| [Human-in-the-Loop Checkpoint](https://www.anthropic.com/engineering/building-effective-agents) | K — Human Control | The Stage Manager pauses at every Gate until the Director approves. |
+| [High-Risk Action Gate](https://www.anthropic.com/engineering/building-effective-agents) | K — Human Control | The Play author can put a Gate before a consequential Act to review the proposed work. |
+| [Failure-Threshold Escalation](https://www.anthropic.com/engineering/building-effective-agents) | K — Human Control | If the Lead exhausts the retries, the Stage Manager stops and asks the Director. |
+| [Independent Verifier](https://www.anthropic.com/engineering/building-effective-agents) | D — Verification & Evaluation | The Checklist Agent assesses the outputs against the checklist in a separate context. |
+| [Evidence-Based Completion](https://www.anthropic.com/engineering/building-effective-agents) | D — Verification & Evaluation | Each verification report records the evidence and verdict. Any qualifying exception must preserve a failed verdict. |
+| [State Machine](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) | L — Memory & State | The Stage Manager follows the [lifecycle](../model/execution/lifecycle.md) and records changes in `progress.md`. |
+| [Maker-Checker](https://www.anthropic.com/engineering/building-effective-agents) | C — Orchestration | The Lead and Cast produce the work. The Checklist Agent verifies it. |
+| [Programmatic Gate](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/agent-patterns.html) | H — Deterministic Control | A checklist can require a script or test to verify an output. The Stage Manager still needs explicit human approval at a Gate. |
+| [P4 — Separate Generation From Verification](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) | Principle | The Stage Manager calls the verifier independently of the Lead and Cast. |
+| [Minimal-Context Handoff](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | E — Context Engineering | The next Act reads the files relevant to its assignment. |
+| [Artifact-Based Handoff](https://www.anthropic.com/engineering/building-effective-agents) | E — Context Engineering | The Act publishes shared outputs in `handoffs/<act>/`. The Checklist Agent records its findings in `verifications/<act>/`. |

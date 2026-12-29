@@ -1,6 +1,8 @@
 # Pattern Summary
 
-The Theater Model implements or directly avoids **36 patterns** from the AI agent design patterns research literature.
+The index groups **33 patterns** into 11 families and lists **2 principles** and **2 anti-patterns** separately. That makes **37 entries**. The names and groupings describe how this project interprets the linked publications.
+
+Each row links to related reading. The marks show which [design goals](README.md#four-design-goals) an entry supports. One entry can contribute to several goals.
 
 ## Count by family
 
@@ -22,7 +24,7 @@ The Theater Model implements or directly avoids **36 patterns** from the AI agen
 
 ## All patterns
 
-| Pattern | Family | Consolidation | Cache hits | Recoverability | Minimal context |
+| Pattern | Family | Consolidation | Cache efficiency | Recoverability | Minimal context |
 |---------|--------|:---:|:---:|:---:|:---:|
 | [Context Isolation](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | E | | | | x |
 | [Role-Scoped Context](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | E | | x | | x |
@@ -36,7 +38,7 @@ The Theater Model implements or directly avoids **36 patterns** from the AI agen
 | [Context Compaction](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | E | x | | | |
 | [Bounded Retry](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/agent-patterns.html) | I | | | x | |
 | [Checkpoint and Resume](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) | I | x | | x | |
-| [Fresh-Context Retry](https://www.anthropic.com/engineering/building-effective-agents) | I | | | x | |
+| [Fresh verification on retry](https://www.anthropic.com/engineering/building-effective-agents) | I | | | x | |
 | [Human Escalation](https://www.anthropic.com/engineering/building-effective-agents) | I | x | | x | |
 | [Caching](https://www.anthropic.com/engineering/building-effective-agents) | N | | x | | |
 | [Context Minimization](https://www.anthropic.com/engineering/building-effective-agents) | N | | x | | x |
@@ -64,13 +66,13 @@ The Theater Model implements or directly avoids **36 patterns** from the AI agen
 
 ## Source publications
 
-| Publisher | Paper | Patterns drawn |
+| Publisher | Publication | Entries linking here |
 |-----------|-------|---------------:|
-| Anthropic | [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | 12 |
-| Anthropic | [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | 16 |
-| Microsoft | [AI Agent Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) | 3 |
+| Anthropic | [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | 11 |
+| Anthropic | [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | 15 |
+| Microsoft | [AI Agent Orchestration Patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) | 3 |
 | AWS | [Agentic AI Patterns](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/agent-patterns.html) | 2 |
 | AWS | [Agentic AI Security Best Practices](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-security/best-practices-system-design.html) | 1 |
-| Google | [Choose Design Pattern for Agentic AI](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) | 1 |
+| Google | [Choose a design pattern for your agentic AI system](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) | 1 |
 | OpenAI | [Harness Engineering](https://openai.com/index/harness-engineering/) | 3 |
 | OWASP | [Top 10 for Agentic Applications](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) | 1 |

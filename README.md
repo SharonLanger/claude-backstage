@@ -13,8 +13,8 @@ Instructions and tools for specific tasks, with setup guides and examples.
 
 Processes for coordinating agents and developing skills through repeatable stages.
 
-- [Theater Model](workflows/theater-model/README.md) — Coordinate agents through acts, focused context, checks, and human approval gates.
-- [Iteration Harness](workflows/iteration-harness/README.md) — Improve skills through milestones, tests, fixes, and reviews.
+- [Theater Model](workflows/theater-model/README.md) — How agents collaborate.
+- [Iterative Engineering](workflows/iterative-engineering/README.md) — How agents build and improve.
 
 ## 🛠️ [Scripts](scripts/README.md)
 

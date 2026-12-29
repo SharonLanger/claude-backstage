@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="246" viewBox="0 0 1120 246" role="img" aria-labelledby="title desc">
+  <title id="title">Launch interactive case study · Coming soon</title>
+  <desc id="desc">Meet the cast and follow a fix in sl-blueprint-run. The interactive case study is coming soon.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1120" height="246" rx="22"/>
+    </clipPath>
+    <linearGradient id="ink" x1="0" x2="1" y1="0" y2=".45">
+      <stop offset="0%" stop-color="#091328"/>
+      <stop offset="58%" stop-color="#080f20"/>
+      <stop offset="100%" stop-color="#0c1127"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop offset="0%" stop-color="#824247"/>
+      <stop offset="50%" stop-color="#562d42"/>
+      <stop offset="100%" stop-color="#753654"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#8ca9e0" stroke-width="1" fill="none" opacity=".13"/>
+    </pattern>
+    <radialGradient id="aqua">
+      <stop offset="0%" stop-color="#ffad60" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffad60" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="plum">
+      <stop offset="0%" stop-color="#ed4268" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ed4268" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose">
+      <stop offset="0%" stop-color="#ff537b" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff537b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gold">
+      <stop offset="0%" stop-color="#ff9c43" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff9c43" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="night">
+      <stop offset="0%" stop-color="#241321"/>
+      <stop offset="45%" stop-color="#1e1021"/>
+      <stop offset="68%" stop-color="#271327"/>
+      <stop offset="100%" stop-color="#321426"/>
+    </linearGradient>
+    <linearGradient id="top">
+      <stop offset="0%" stop-color="#ff8f79" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#ffb674" stop-opacity="0.78"/>
+      <stop offset="39%" stop-color="#ffd38f" stop-opacity="0.14"/>
+      <stop offset="61%" stop-color="#ff92a2" stop-opacity="0.66"/>
+      <stop offset="83%" stop-color="#ffc093" stop-opacity="0.87"/>
+      <stop offset="100%" stop-color="#ff8490" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="jewel">
+      <stop offset="0%" stop-color="#ffe0a1"/>
+      <stop offset="60%" stop-color="#ffbc87"/>
+      <stop offset="100%" stop-color="#ff9a94"/>
+    </linearGradient>
+    <linearGradient id="button" x1="0" x2="1" y1="0" y2=".55">
+      <stop offset="0%" stop-color="#fff1b0"/>
+      <stop offset="31%" stop-color="#ffd18b"/>
+      <stop offset="73%" stop-color="#ffad7c"/>
+      <stop offset="100%" stop-color="#ff967f"/>
+    </linearGradient>
+    <linearGradient id="high" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.64"/>
+      <stop offset="55%" stop-color="#ffefd3" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#ef673c" stop-opacity="0.19"/>
+    </linearGradient>
+    <linearGradient id="bevel">
+      <stop offset="0%" stop-color="#e8a651"/>
+      <stop offset="52%" stop-color="#dd6a31"/>
+      <stop offset="100%" stop-color="#be415b"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop offset="0%" stop-color="#ffffd4"/>
+      <stop offset="50%" stop-color="#ffdbac"/>
+      <stop offset="100%" stop-color="#ffa68a"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" x2="1" y1="0" y2=".24">
+      <stop offset="0%" stop-color="#f4f8ff" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#fff2be" stop-opacity="0.2"/>
+      <stop offset="56%" stop-color="#fff7ea" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#f4f8ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="face">
+      <rect x="678" y="52" width="393" height="102" rx="34"/>
+    </clipPath>
+  </defs>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes breathe{0%,100%{opacity:.4}50%{opacity:1}}
+    @keyframes sweep{0%,17%{opacity:0;transform:translateX(0px)}22%,47%{opacity:.87}52%,100%{opacity:0;transform:translateX(562px)}}
+    @keyframes nudge{0%,66%,100%{transform:translateX(0px)}74%,90%{transform:translateX(5px)}82%{transform:translateX(1px)}}
+    @keyframes fly1{0%,3%{stroke-dashoffset:31px;opacity:0}4%{opacity:1}92%{opacity:1}93%,100%{stroke-dashoffset:-285px;opacity:0}}
+    @keyframes fly2{0%,3%{stroke-dashoffset:31px;opacity:0}4%{opacity:1}92%{opacity:1}93%,100%{stroke-dashoffset:-223px;opacity:0}}
+    @keyframes fly3{0%,3%{stroke-dashoffset:31px;opacity:0}4%{opacity:1}92%{opacity:1}93%,100%{stroke-dashoffset:-285px;opacity:0}}
+    @keyframes run4{from{stroke-dashoffset:-178.1px}to{stroke-dashoffset:-1167.7px}}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="1120" height="246" rx="22" fill="url(#ink)" opacity="1" stroke="none" stroke-width="1"/>
+    <!-- Production case study. The play control is a preview until the walkthrough is published. -->
+    <rect x="0" y="0" width="1120" height="246" rx="0" fill="url(#night)" opacity="1" stroke="none" stroke-width="1"/>
+    <ellipse cx="0" cy="77" rx="450" ry="222" fill="url(#aqua)" opacity="0.135"/>
+    <ellipse cx="521" cy="151" rx="292" ry="202" fill="url(#plum)" opacity="0.24"/>
+    <ellipse cx="983" cy="100" rx="364" ry="270" fill="url(#rose)" opacity="0.21"/>
+    <rect x="404" y="0" width="716" height="246" rx="0" fill="url(#grid)" opacity="0.47" stroke="none" stroke-width="1"/>
+    <path d="M1 1H1119l.01 .1" stroke="url(#top)" stroke-width="2" opacity="0.9" fill="none"/>
+    <path d="M1 245H1119l.01 .1" stroke="url(#top)" stroke-width="2" opacity="0.68" fill="none"/>
+    <g style="animation:breathe 5s ease-in-out -0s infinite">
+      <path d="M771 161h.01M673 49h.01M520 200h.01M980 205h.01M791 58h.01M639 100h.01M1017 157h.01M611 187h.01M727 164h.01M1087 180h.01M475 74h.01M756 207h.01M819 62h.01M707 33h.01M670 189h.01M601 172h.01" stroke="#c2d1eb" stroke-width="1.3" opacity="0.5" fill="none"/>
+    </g>
+    <g style="animation:breathe 6s ease-in-out -2s infinite">
+      <path d="M534 21h.01M557 153h.01M589 35h.01M658 216h.01M732 218h.01M716 36h.01M983 62h.01M910 154h.01M957 97h.01M541 77h.01M537 76h.01M927 181h.01M1075 72h.01M642 224h.01M913 212h.01M968 37h.01" stroke="#ffd38f" stroke-width="1.7" opacity="0.4" fill="none"/>
+    </g>
+    <g style="animation:breathe 7s ease-in-out -4s infinite">
+      <path d="M601 49h.01M1080 183h.01M759 152h.01M670 45h.01M1064 189h.01M804 214h.01M857 236h.01M1079 144h.01M599 220h.01M625 99h.01M771 51h.01M919 70h.01M572 95h.01M597 153h.01M951 187h.01M816 128h.01" stroke="#ff92a2" stroke-width="2.2" opacity="0.3" fill="none"/>
+    </g>
+    <circle cx="554" cy="122" r="82" fill="none" opacity="0.13" stroke="#fa9ca2" stroke-width="1.3" stroke-dasharray="2 9"/>
+    <circle cx="554" cy="122" r="109" fill="none" opacity="0.13" stroke="#fa9ca2" stroke-width="1.3" stroke-dasharray="2 9"/>
+    <circle cx="554" cy="122" r="132" fill="none" opacity="0.13" stroke="#fa9ca2" stroke-width="1.3" stroke-dasharray="2 9"/>
+    <path d="M488 34h6M491 31v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M594 215h6M597 212v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M1084 184h6M1087 181v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M420 215h6M423 212v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M478 122H498C538 122 524 58 568 58H584C624 58 617 122 655 122H700" stroke="#ff92a2" stroke-width="10" opacity="0.045" fill="none"/>
+    <path d="M478 122H498C538 122 524 58 568 58H584C624 58 617 122 655 122H700" stroke="#ff92a2" stroke-width="2" opacity="0.55" fill="none"/>
+    <g stroke-dasharray="31 318" opacity="0" style="animation:fly1 3.7s linear -0s infinite">
+      <path d="M478 122H498C538 122 524 58 568 58H584C624 58 617 122 655 122H700" stroke="#ffd8b3" stroke-width="10.7" opacity="0.17" fill="none"/>
+      <path d="M478 122H498C538 122 524 58 568 58H584C624 58 617 122 655 122H700" stroke="#ffd8b3" stroke-width="3.7" opacity="1" fill="none"/>
+      <path d="M478 122H498C538 122 524 58 568 58H584C624 58 617 122 655 122H700" stroke="#f4f8ff" stroke-width="1.7" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M478 122H498C538 122 524 122 568 122H584C624 122 617 122 655 122H700" stroke="#ff92a2" stroke-width="10" opacity="0.045" fill="none"/>
+    <path d="M478 122H498C538 122 524 122 568 122H584C624 122 617 122 655 122H700" stroke="#ff92a2" stroke-width="2" opacity="0.55" fill="none"/>
+    <g stroke-dasharray="31 256" opacity="0" style="animation:fly2 3.7s linear -0s infinite">
+      <path d="M478 122H498C538 122 524 122 568 122H584C624 122 617 122 655 122H700" stroke="#ffd38f" stroke-width="10.7" opacity="0.17" fill="none"/>
+      <path d="M478 122H498C538 122 524 122 568 122H584C624 122 617 122 655 122H700" stroke="#ffd38f" stroke-width="3.7" opacity="1" fill="none"/>
+      <path d="M478 122H498C538 122 524 122 568 122H584C624 122 617 122 655 122H700" stroke="#f4f8ff" stroke-width="1.7" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M478 122H498C538 122 524 186 568 186H584C624 186 617 122 655 122H700" stroke="#ff92a2" stroke-width="10" opacity="0.045" fill="none"/>
+    <path d="M478 122H498C538 122 524 186 568 186H584C624 186 617 122 655 122H700" stroke="#ff92a2" stroke-width="2" opacity="0.55" fill="none"/>
+    <g stroke-dasharray="31 318" opacity="0" style="animation:fly3 3.7s linear -0s infinite">
+      <path d="M478 122H498C538 122 524 186 568 186H584C624 186 617 122 655 122H700" stroke="#ffd8b3" stroke-width="10.7" opacity="0.17" fill="none"/>
+      <path d="M478 122H498C538 122 524 186 568 186H584C624 186 617 122 655 122H700" stroke="#ffd8b3" stroke-width="3.7" opacity="1" fill="none"/>
+      <path d="M478 122H498C538 122 524 186 568 186H584C624 186 617 122 655 122H700" stroke="#f4f8ff" stroke-width="1.7" opacity="0.95" fill="none"/>
+    </g>
+    <ellipse cx="478" cy="122" rx="51" ry="51" fill="url(#aqua)" opacity="0.59"/>
+    <circle cx="478" cy="122" r="30" fill="#281728" opacity="1" stroke="#ffd38f" stroke-width="1.8"/>
+    <g transform="translate(478 123) scale(1.05)">
+      <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffd38f" stroke-width="2"/>
+      <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffd38f" stroke-width="2.3" opacity="1" fill="none"/>
+      <circle cx="0" cy="-13" r="1.9" fill="#ffd38f" opacity="1" stroke="none" stroke-width="1"/>
+    </g>
+    <g style="animation:breathe 3.7s ease-in-out -0.33s infinite">
+      <ellipse cx="573" cy="58" rx="39" ry="39" fill="url(#plum)" opacity="0.82"/>
+    </g>
+    <circle cx="573" cy="58" r="20" fill="#2c1225" opacity="1" stroke="#ffa1a3" stroke-width="1.5"/>
+    <g transform="translate(573 58) scale(0.8)">
+      <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffc6b1" stroke-width="2"/>
+      <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffc6b1" stroke-width="2.3" opacity="1" fill="none"/>
+      <circle cx="0" cy="-13" r="1.9" fill="#ffc6b1" opacity="1" stroke="none" stroke-width="1"/>
+    </g>
+    <g style="animation:breathe 3.7s ease-in-out -0.53s infinite">
+      <ellipse cx="573" cy="122" rx="39" ry="39" fill="url(#plum)" opacity="0.82"/>
+    </g>
+    <circle cx="573" cy="122" r="20" fill="#2c1225" opacity="1" stroke="#ffa1a3" stroke-width="1.5"/>
+    <g transform="translate(573 122) scale(0.8)">
+      <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffc6b1" stroke-width="2"/>
+      <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffc6b1" stroke-width="2.3" opacity="1" fill="none"/>
+      <circle cx="0" cy="-13" r="1.9" fill="#ffc6b1" opacity="1" stroke="none" stroke-width="1"/>
+    </g>
+    <g style="animation:breathe 3.7s ease-in-out -0.73s infinite">
+      <ellipse cx="573" cy="186" rx="39" ry="39" fill="url(#plum)" opacity="0.82"/>
+    </g>
+    <circle cx="573" cy="186" r="20" fill="#2c1225" opacity="1" stroke="#ffa1a3" stroke-width="1.5"/>
+    <g transform="translate(573 186) scale(0.8)">
+      <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffc6b1" stroke-width="2"/>
+      <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffc6b1" stroke-width="2.3" opacity="1" fill="none"/>
+      <circle cx="0" cy="-13" r="1.9" fill="#ffc6b1" opacity="1" stroke="none" stroke-width="1"/>
+    </g>
+    <!-- The production example shows how different agents review and edit a skill. -->
+    <g style="animation:breathe 3s ease-in-out -0s infinite">
+      <circle cx="55" cy="52" r="14" fill="#ffce8c" opacity="0.14" stroke="none" stroke-width="1"/>
+    </g>
+    <circle cx="55" cy="52" r="8" fill="#331c25" opacity="1" stroke="#ffce8c" stroke-width="1.6"/>
+    <g transform="translate(55 52) scale(0.5416666666666666)">
+      <path d="M-7 0-2 5 7-5" stroke="#ffce8c" stroke-width="1.9" opacity="1" fill="none"/>
+    </g>
+    <text x="78" y="58" font-size="18" font-weight="600" text-anchor="start" fill="#ffdbc0" letter-spacing="1.8" class="mono">PRODUCTION CASE STUDY</text>
+    <text x="40" y="124" font-size="46" font-weight="700" text-anchor="start" fill="#f4f8ff" letter-spacing="-1.45">Meet the cast.</text>
+    <text x="40" y="174" font-size="46" font-weight="700" text-anchor="start" fill="url(#jewel)" letter-spacing="-1.42">Follow a fix.</text>
+    <path d="M43 206h61" stroke="#ffce8c" stroke-width="3" opacity="0.9" fill="none"/>
+    <path d="M112 206h12" stroke="#ffd38f" stroke-width="3" opacity="0.7" fill="none"/>
+    <path d="M132 206h5" stroke="#ff92a2" stroke-width="3" opacity="0.6" fill="none"/>
+    <!-- A raised play button with a sweeping highlight and traveling chevrons. -->
+    <ellipse cx="869" cy="108" rx="272" ry="146" fill="url(#gold)" opacity="0.34"/>
+    <g style="animation:breathe 3.7s ease-in-out -0.1s infinite">
+      <ellipse cx="850" cy="115" rx="268" ry="113" fill="url(#rose)" opacity="0.36"/>
+    </g>
+    <rect x="664" y="40" width="421" height="138" rx="47" fill="#421f31" opacity="0.64" stroke="#ad5d59" stroke-width="1.6"/>
+    <rect x="670" y="45" width="409" height="126" rx="43" fill="#271327" opacity="1" stroke="#7d3946" stroke-width="1.8"/>
+    <rect x="678" y="61" width="393" height="102" rx="34" fill="url(#bevel)" opacity="1" stroke="none" stroke-width="1"/>
+    <rect x="678" y="52" width="393" height="102" rx="34" fill="url(#button)" opacity="1" stroke="url(#rim)" stroke-width="2.5"/>
+    <rect x="679" y="53" width="391" height="100" rx="33" fill="url(#high)" opacity="0.58" stroke="none" stroke-width="1"/>
+    <g clip-path="url(#face)">
+      <rect x="528" y="45" width="141" height="115" rx="0" fill="url(#glint)" opacity="0" stroke="none" stroke-width="1" style="animation:sweep 4.8s ease-in-out infinite"/>
+    </g>
+    <g stroke-dashoffset="-178.1" style="animation:run4 6s linear 0s infinite">
+      <path d="M711 46H1037A41 41 0 0 1 1078 87V127A41 41 0 0 1 1037 168H711A41 41 0 0 1 670 127V87A41 41 0 0 1 711 46Z" stroke="#ffefd4" stroke-width="7" opacity="0.12" fill="none" stroke-dasharray="113 876.6"/>
+      <path d="M711 46H1037A41 41 0 0 1 1078 87V127A41 41 0 0 1 1037 168H711A41 41 0 0 1 670 127V87A41 41 0 0 1 711 46Z" stroke="#ffefd4" stroke-width="2.2" opacity="0.96" fill="none" stroke-dasharray="110 879.6"/>
+    </g>
+    <circle cx="735" cy="104" r="36" fill="#ffd996" opacity="0.67" stroke="#b66536" stroke-width="1"/>
+    <circle cx="735" cy="103" r="31" fill="#23152a" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M727 91Q727 87 731 89L750 101Q753 103 750 105L731 117Q727 119 727 115Z" stroke="#ffdf9d" stroke-width="0.9" opacity="1" fill="url(#rim)"/>
+    <text x="890" y="97" font-size="25" font-weight="700" text-anchor="middle" fill="#281528" letter-spacing="-.64">Launch interactive<tspan x="890" dy="31">case study</tspan></text>
+    <g style="animation:nudge 3.7s ease-in-out infinite">
+      <path d="M1015 93l10 10-10 10" stroke="#623034" stroke-width="4" opacity="0.55" fill="none"/>
+      <path d="M1028 93l10 10-10 10" stroke="#27152b" stroke-width="4" opacity="1" fill="none"/>
+    </g>
+    <text x="873" y="211" font-size="20" font-weight="600" text-anchor="middle" fill="#ffdece" letter-spacing="3.6" class="mono">COMING SOON</text>
+  </g>
+  <rect x="1" y="1" width="1118" height="244" rx="21" fill="none" opacity="1" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>

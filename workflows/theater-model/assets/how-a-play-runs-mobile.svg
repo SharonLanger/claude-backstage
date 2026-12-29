@@ -1,0 +1,500 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="858" viewBox="0 0 640 858" role="img" aria-labelledby="title desc">
+  <title id="title">How a Play runs</title>
+  <desc id="desc">The Stage Manager assigns an Act to a Lead who delegates to the Cast. A failed check triggers a correction. A fresh Checklist Agent rechecks the outputs. The Director decides at a Gate.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="640" height="858" rx="22"/>
+    </clipPath>
+    <linearGradient id="ink" x1="0" x2="1" y1="0" y2=".45">
+      <stop offset="0%" stop-color="#091328"/>
+      <stop offset="58%" stop-color="#080f20"/>
+      <stop offset="100%" stop-color="#0c1127"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop offset="0%" stop-color="#774351"/>
+      <stop offset="45%" stop-color="#462a44"/>
+      <stop offset="75%" stop-color="#804246"/>
+      <stop offset="100%" stop-color="#58374d"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#8ca9e0" stroke-width="1" fill="none" opacity=".13"/>
+    </pattern>
+    <radialGradient id="plum">
+      <stop offset="0%" stop-color="#9045ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#9045ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose">
+      <stop offset="0%" stop-color="#ff537b" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff537b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gold">
+      <stop offset="0%" stop-color="#ff9c43" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff9c43" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gem">
+      <stop offset="0%" stop-color="#6bf4cb" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#6bf4cb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stage">
+      <stop offset="0%" stop-color="#261527"/>
+      <stop offset="48%" stop-color="#170f22"/>
+      <stop offset="80%" stop-color="#221226"/>
+      <stop offset="100%" stop-color="#1e1222"/>
+    </linearGradient>
+    <linearGradient id="drama">
+      <stop offset="0%" stop-color="#ffa875" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#ffab76" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ffdc8d" stop-opacity="1"/>
+      <stop offset="83%" stop-color="#ffa178" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffa178" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffacc" stop-opacity="0.64"/>
+      <stop offset="20%" stop-color="#ffd991" stop-opacity="0.3"/>
+      <stop offset="86%" stop-color="#ffb64e" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffdabb" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="bottom">
+      <stop offset="0%" stop-color="#251726"/>
+      <stop offset="44%" stop-color="#201427"/>
+      <stop offset="100%" stop-color="#211529"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes breathe{0%,100%{opacity:.4}50%{opacity:1}}
+    @keyframes work{0%{opacity:.04}3%{opacity:.04}5%{opacity:1}14%{opacity:1}16%{opacity:.04}41%{opacity:.04}43%{opacity:1}52%{opacity:1}54%{opacity:.04}100%{opacity:.04}}
+    @keyframes checking{0%{opacity:.04}22%{opacity:.04}24%{opacity:1}30%{opacity:1}32%{opacity:.04}60%{opacity:.04}62%{opacity:1}69%{opacity:1}71%{opacity:.04}100%{opacity:.04}}
+    @keyframes failure{0%{opacity:0}28%{opacity:0}30%{opacity:1}38%{opacity:1}40%{opacity:0}100%{opacity:0}}
+    @keyframes success{0%{opacity:0}66%{opacity:0}68%{opacity:1}77%{opacity:1}79%{opacity:0}100%{opacity:0}}
+    @keyframes approval{0%{opacity:.04}81%{opacity:.04}83%{opacity:1}94%{opacity:1}96%{opacity:.04}100%{opacity:.04}}
+    @keyframes manage{0%{opacity:.04}1%{opacity:1}4%{opacity:1}6%{opacity:.04}15%{opacity:.04}17%{opacity:1}20%{opacity:1}22%{opacity:.04}33%{opacity:.04}35%{opacity:1}39%{opacity:1}41%{opacity:.04}53%{opacity:.04}55%{opacity:1}58%{opacity:1}60%{opacity:.04}72%{opacity:.04}74%{opacity:1}78%{opacity:1}80%{opacity:.04}94%{opacity:.04}96%{opacity:1}98%{opacity:1}100%{opacity:.04}}
+    @keyframes fly1{0%,1%{stroke-dashoffset:34px;opacity:0}2%{opacity:1}6%{opacity:1}7%,100%{stroke-dashoffset:-402px;opacity:0}}
+    @keyframes fly2{0%,38%{stroke-dashoffset:34px;opacity:0}39%{opacity:1}44%{opacity:1}45%,100%{stroke-dashoffset:-402px;opacity:0}}
+    @keyframes fly3{0%,12%{stroke-dashoffset:34px;opacity:0}13%{opacity:1}18%{opacity:1}19%,100%{stroke-dashoffset:-336px;opacity:0}}
+    @keyframes fly4{0%,50%{stroke-dashoffset:34px;opacity:0}51%{opacity:1}56%{opacity:1}57%,100%{stroke-dashoffset:-336px;opacity:0}}
+    @keyframes fly5{0%,19%{stroke-dashoffset:34px;opacity:0}20%{opacity:1}24%{opacity:1}25%,100%{stroke-dashoffset:-230px;opacity:0}}
+    @keyframes fly6{0%,57%{stroke-dashoffset:34px;opacity:0}58%{opacity:1}62%{opacity:1}63%,100%{stroke-dashoffset:-230px;opacity:0}}
+    @keyframes fly7{0%,30%{stroke-dashoffset:34px;opacity:0}31%{opacity:1}36%{opacity:1}37%,100%{stroke-dashoffset:-227px;opacity:0}}
+    @keyframes fly8{0%,68%{stroke-dashoffset:34px;opacity:0}69%{opacity:1}75%{opacity:1}76%,100%{stroke-dashoffset:-227px;opacity:0}}
+    @keyframes fly9{0%,77%{stroke-dashoffset:34px;opacity:0}78%{opacity:1}83%{opacity:1}84%,100%{stroke-dashoffset:-333px;opacity:0}}
+    @keyframes fly10{0%,92%{stroke-dashoffset:34px;opacity:0}93%{opacity:1}98%{opacity:1}99%,100%{stroke-dashoffset:-357px;opacity:0}}
+    @keyframes fly11{0%,7%{stroke-dashoffset:15px;opacity:0}8%{opacity:1}11%{opacity:1}12%,100%{stroke-dashoffset:-105px;opacity:0}}
+    @keyframes fly12{0%,45%{stroke-dashoffset:15px;opacity:0}46%{opacity:1}49%{opacity:1}50%,100%{stroke-dashoffset:-105px;opacity:0}}
+    @keyframes fly13{0%,7%{stroke-dashoffset:15px;opacity:0}8%{opacity:1}11%{opacity:1}12%,100%{stroke-dashoffset:-105px;opacity:0}}
+    @keyframes fly14{0%,45%{stroke-dashoffset:15px;opacity:0}46%{opacity:1}49%{opacity:1}50%,100%{stroke-dashoffset:-105px;opacity:0}}
+    @keyframes cue1{0%{opacity:0}1%{opacity:1}18%{opacity:1}20%{opacity:0}100%{opacity:0}}
+    @keyframes cue2{0%{opacity:0}19%{opacity:0}21%{opacity:1}36%{opacity:1}38%{opacity:0}100%{opacity:0}}
+    @keyframes cue3{0%{opacity:0}37%{opacity:0}39%{opacity:1}56%{opacity:1}58%{opacity:0}100%{opacity:0}}
+    @keyframes cue4{0%{opacity:0}57%{opacity:0}59%{opacity:1}75%{opacity:1}77%{opacity:0}100%{opacity:0}}
+    @keyframes cue5{0%{opacity:0}76%{opacity:0}78%{opacity:1}98%{opacity:1}100%{opacity:0}}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="1120" height="858" rx="22" fill="url(#ink)" opacity="1" stroke="none" stroke-width="1"/>
+    <rect x="0" y="0" width="1120" height="858" rx="0" fill="url(#stage)" opacity="1" stroke="none" stroke-width="1"/>
+    <ellipse cx="134" cy="351" rx="343" ry="324" fill="url(#gold)" opacity="0.1"/>
+    <ellipse cx="640" cy="45" rx="360" ry="310" fill="url(#gem)" opacity="0.09"/>
+    <ellipse cx="545" cy="669" rx="335" ry="275" fill="url(#plum)" opacity="0.12"/>
+    <ellipse cx="0" cy="351" rx="310" ry="345" fill="url(#rose)" opacity="0.16"/>
+    <rect x="0" y="0" width="640" height="772" rx="0" fill="url(#grid)" opacity="0.28" stroke="none" stroke-width="1"/>
+    <g style="animation:breathe 5s ease-in-out -0s infinite">
+      <path d="M219 274h.01M399 35h.01M204 234h.01M410 755h.01M581 14h.01M265 701h.01M369 736h.01M187 36h.01M306 699h.01M80 384h.01M13 119h.01M439 365h.01M437 108h.01M406 534h.01M599 315h.01M278 742h.01M73 480h.01M446 272h.01M596 337h.01M583 9h.01M51 676h.01M197 643h.01M497 642h.01M395 329h.01M294 405h.01M364 499h.01M144 552h.01M447 81h.01M181 313h.01M300 250h.01M106 415h.01M488 534h.01M95 436h.01M39 25h.01" stroke="#c2d1eb" stroke-width="1.3" opacity="0.5" fill="none"/>
+    </g>
+    <g style="animation:breathe 6s ease-in-out -2s infinite">
+      <path d="M433 13h.01M625 599h.01M609 673h.01M392 721h.01M134 577h.01M231 129h.01M559 460h.01M212 538h.01M237 744h.01M252 143h.01M560 100h.01M505 347h.01M526 296h.01M227 522h.01M198 606h.01M150 192h.01M180 379h.01M334 301h.01M188 49h.01M129 225h.01M583 73h.01M232 58h.01M110 680h.01M123 118h.01M475 577h.01M469 373h.01M277 690h.01M213 137h.01M329 197h.01M307 553h.01M73 97h.01M478 77h.01M301 36h.01M554 107h.01" stroke="#65e6ff" stroke-width="1.7" opacity="0.4" fill="none"/>
+    </g>
+    <g style="animation:breathe 7s ease-in-out -4s infinite">
+      <path d="M196 221h.01M394 162h.01M515 137h.01M353 158h.01M222 463h.01M211 345h.01M352 596h.01M463 390h.01M62 499h.01M247 481h.01M353 27h.01M621 405h.01M542 593h.01M83 293h.01M227 11h.01M537 705h.01M521 371h.01M34 385h.01M427 241h.01M95 586h.01M495 639h.01M66 146h.01M536 737h.01M46 649h.01M282 296h.01M582 96h.01M458 586h.01M66 681h.01M132 142h.01M333 261h.01M319 340h.01M113 316h.01M293 534h.01M498 132h.01" stroke="#ba9bff" stroke-width="2.2" opacity="0.3" fill="none"/>
+    </g>
+    <path d="M63 -8 Q82 146.7 -17 247" stroke="#ff9769" stroke-width="1.4" opacity="0.14" fill="none"/>
+    <path d="M577 -8 Q558 146.7 657 247" stroke="#e87e8f" stroke-width="1.4" opacity="0.11" fill="none"/>
+    <path d="M82 -8 Q101 146.7 -17 270" stroke="#ff9769" stroke-width="1.4" opacity="0.14" fill="none"/>
+    <path d="M558 -8 Q539 146.7 657 270" stroke="#e87e8f" stroke-width="1.4" opacity="0.11" fill="none"/>
+    <path d="M101 -8 Q120 146.7 -17 293" stroke="#ff9769" stroke-width="1.4" opacity="0.14" fill="none"/>
+    <path d="M539 -8 Q520 146.7 657 293" stroke="#e87e8f" stroke-width="1.4" opacity="0.11" fill="none"/>
+    <path d="M120 -8 Q139 146.7 -17 316" stroke="#ff9769" stroke-width="1.4" opacity="0.14" fill="none"/>
+    <path d="M520 -8 Q501 146.7 657 316" stroke="#e87e8f" stroke-width="1.4" opacity="0.11" fill="none"/>
+    <path d="M139 -8 Q158 146.7 -17 339" stroke="#ff9769" stroke-width="1.4" opacity="0.14" fill="none"/>
+    <path d="M501 -8 Q482 146.7 657 339" stroke="#e87e8f" stroke-width="1.4" opacity="0.11" fill="none"/>
+    <g style="animation:breathe 4.8s ease-in-out -0.6s infinite">
+      <g transform="translate(585 44) scale(0.71)">
+        <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+        <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#ffe6cb" stroke-width="1" opacity="0.95" fill="#ffe6cb"/>
+        <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+    <g style="animation:breathe 4.8s ease-in-out -1.2s infinite">
+      <g transform="translate(48 709) scale(0.71)">
+        <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+        <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#ffe6cb" stroke-width="1" opacity="0.95" fill="#ffe6cb"/>
+        <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+    <g style="animation:breathe 4.8s ease-in-out -3.1s infinite">
+      <g transform="translate(593 738) scale(0.71)">
+        <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+        <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#ffe6cb" stroke-width="1" opacity="0.95" fill="#ffe6cb"/>
+        <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+    <g style="animation:breathe 4.8s ease-in-out -1.6s infinite">
+      <g transform="translate(181 61) scale(0.71)">
+        <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+        <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#ffe6cb" stroke-width="1" opacity="0.95" fill="#ffe6cb"/>
+        <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+    <g style="animation:breathe 4.8s ease-in-out -3.1s infinite">
+      <g transform="translate(43 701) scale(0.71)">
+        <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+        <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#ffe6cb" stroke-width="1" opacity="0.95" fill="#ffe6cb"/>
+        <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+    <!-- One Act with a failed check, a retry, a fresh verification and a Gate. -->
+    <ellipse cx="488" cy="123" rx="78" ry="78" fill="url(#rose)" opacity="0.29"/>
+    <g opacity="0" style="animation:work 14s ease-in-out infinite">
+      <ellipse cx="488" cy="123" rx="107" ry="107" fill="url(#rose)" opacity="0.62"/>
+      <circle cx="488" cy="123" r="47" fill="none" opacity="0.87" stroke="#ff9f97" stroke-width="2.6"/>
+      <g transform="translate(488 123) scale(1)">
+        <g transform="translate(0 -46) scale(0.75)">
+          <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#rose)" opacity="0.55"/>
+          <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#f4f8ff" stroke-width="1" opacity="0.95" fill="#f4f8ff"/>
+          <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+    <ellipse cx="488" cy="364" rx="87" ry="87" fill="url(#gem)" opacity="0.29"/>
+    <g opacity="0" style="animation:checking 14s ease-in-out infinite">
+      <ellipse cx="488" cy="364" rx="116" ry="116" fill="url(#gem)" opacity="0.62"/>
+      <circle cx="488" cy="364" r="56" fill="none" opacity="0.87" stroke="#77f6d4" stroke-width="2.6"/>
+      <g transform="translate(488 364) scale(1)">
+        <g transform="translate(0 -55) scale(0.75)">
+          <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gem)" opacity="0.55"/>
+          <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#f4f8ff" stroke-width="1" opacity="0.95" fill="#f4f8ff"/>
+          <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+    <ellipse cx="488" cy="609" rx="87" ry="87" fill="url(#plum)" opacity="0.29"/>
+    <g opacity="0" style="animation:approval 14s ease-in-out infinite">
+      <ellipse cx="488" cy="609" rx="116" ry="116" fill="url(#plum)" opacity="0.62"/>
+      <circle cx="488" cy="609" r="56" fill="none" opacity="0.87" stroke="#cfadff" stroke-width="2.6"/>
+      <g transform="translate(488 609) scale(1)">
+        <g transform="translate(0 -55) scale(0.75)">
+          <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#plum)" opacity="0.55"/>
+          <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#f4f8ff" stroke-width="1" opacity="0.95" fill="#f4f8ff"/>
+          <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+    <ellipse cx="134" cy="351" rx="103" ry="103" fill="url(#gold)" opacity="0.29"/>
+    <g opacity="0" style="animation:manage 14s ease-in-out infinite">
+      <ellipse cx="134" cy="351" rx="132" ry="132" fill="url(#gold)" opacity="0.62"/>
+      <circle cx="134" cy="351" r="72" fill="none" opacity="0.87" stroke="#ffd28e" stroke-width="2.6"/>
+      <g transform="translate(134 351) scale(1)">
+        <g transform="translate(0 -71) scale(0.75)">
+          <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+          <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#f4f8ff" stroke-width="1" opacity="0.95" fill="#f4f8ff"/>
+          <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+    <!-- Requests and responses travel via the Stage Manager. -->
+    <path d="M149 278C199 71 261 79 440 115" stroke="#ff9f97" stroke-width="9" opacity="0.055" fill="none"/>
+    <path d="M149 278C199 71 261 79 440 115" stroke="#ff9f97" stroke-width="1.9" opacity="0.59" fill="none"/>
+    <g stroke-dasharray="34 438" opacity="0" style="animation:fly1 14s linear -0s infinite">
+      <path d="M149 278C199 71 261 79 440 115" stroke="#ffd28e" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M149 278C199 71 261 79 440 115" stroke="#ffd28e" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M149 278C199 71 261 79 440 115" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g stroke-dasharray="34 438" opacity="0" style="animation:fly2 14s linear -0s infinite">
+      <path d="M149 278C199 71 261 79 440 115" stroke="#ff727e" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M149 278C199 71 261 79 440 115" stroke="#ff727e" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M149 278C199 71 261 79 440 115" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g transform="translate(440 115) scale(1)">
+      <g transform="rotate(11)">
+        <path d="M-9-6L0 0-9 6" stroke="#ff9f97" stroke-width="2.9" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <text x="292" y="66" font-size="22" font-weight="600" text-anchor="middle" fill="#ff9f97" letter-spacing="-0.48">Assign or retry</text>
+    <path d="M440 138C304 139 234 135 180 292" stroke="#ff9f97" stroke-width="9" opacity="0.055" fill="none"/>
+    <path d="M440 138C304 139 234 135 180 292" stroke="#ff9f97" stroke-width="1.9" opacity="0.59" fill="none"/>
+    <g stroke-dasharray="34 372" opacity="0" style="animation:fly3 14s linear -0s infinite">
+      <path d="M440 138C304 139 234 135 180 292" stroke="#ff9f97" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M440 138C304 139 234 135 180 292" stroke="#ff9f97" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M440 138C304 139 234 135 180 292" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g stroke-dasharray="34 372" opacity="0" style="animation:fly4 14s linear -0s infinite">
+      <path d="M440 138C304 139 234 135 180 292" stroke="#ff9f97" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M440 138C304 139 234 135 180 292" stroke="#ff9f97" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M440 138C304 139 234 135 180 292" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g transform="translate(180 292) scale(1)">
+      <g transform="rotate(109)">
+        <path d="M-9-6L0 0-9 6" stroke="#ff9f97" stroke-width="2.9" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <text x="316" y="186" font-size="22" font-weight="600" text-anchor="middle" fill="#ff9f97" letter-spacing="-0.48">Handoff</text>
+    <path d="M206 337C280 299 354 305 425 346" stroke="#77f6d4" stroke-width="9" opacity="0.055" fill="none"/>
+    <path d="M206 337C280 299 354 305 425 346" stroke="#77f6d4" stroke-width="1.9" opacity="0.59" fill="none"/>
+    <g stroke-dasharray="34 266" opacity="0" style="animation:fly5 14s linear -0s infinite">
+      <path d="M206 337C280 299 354 305 425 346" stroke="#77f6d4" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M206 337C280 299 354 305 425 346" stroke="#77f6d4" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M206 337C280 299 354 305 425 346" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g stroke-dasharray="34 266" opacity="0" style="animation:fly6 14s linear -0s infinite">
+      <path d="M206 337C280 299 354 305 425 346" stroke="#77f6d4" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M206 337C280 299 354 305 425 346" stroke="#77f6d4" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M206 337C280 299 354 305 425 346" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g transform="translate(425 346) scale(1)">
+      <g transform="rotate(30)">
+        <path d="M-9-6L0 0-9 6" stroke="#77f6d4" stroke-width="2.9" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <text x="318" y="289" font-size="22" font-weight="600" text-anchor="middle" fill="#77f6d4" letter-spacing="-0.48">Verify</text>
+    <path d="M425 375C338 404 277 405 206 366" stroke="#77f6d4" stroke-width="9" opacity="0.055" fill="none"/>
+    <path d="M425 375C338 404 277 405 206 366" stroke="#77f6d4" stroke-width="1.9" opacity="0.59" fill="none"/>
+    <g stroke-dasharray="34 263" opacity="0" style="animation:fly7 14s linear -0s infinite">
+      <path d="M425 375C338 404 277 405 206 366" stroke="#ff727e" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M425 375C338 404 277 405 206 366" stroke="#ff727e" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M425 375C338 404 277 405 206 366" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g stroke-dasharray="34 263" opacity="0" style="animation:fly8 14s linear -0s infinite">
+      <path d="M425 375C338 404 277 405 206 366" stroke="#77f6d4" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M425 375C338 404 277 405 206 366" stroke="#77f6d4" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M425 375C338 404 277 405 206 366" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g transform="translate(206 366) scale(1)">
+      <g transform="rotate(208)">
+        <path d="M-9-6L0 0-9 6" stroke="#77f6d4" stroke-width="2.9" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <text x="316" y="429" font-size="22" font-weight="600" text-anchor="middle" fill="#77f6d4" letter-spacing="-0.48">Report</text>
+    <path d="M199 384C308 446 237 589 426 594" stroke="#cfadff" stroke-width="9" opacity="0.055" fill="none"/>
+    <path d="M199 384C308 446 237 589 426 594" stroke="#cfadff" stroke-width="1.9" opacity="0.59" fill="none"/>
+    <g stroke-dasharray="34 369" opacity="0" style="animation:fly9 14s linear -0s infinite">
+      <path d="M199 384C308 446 237 589 426 594" stroke="#cfadff" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M199 384C308 446 237 589 426 594" stroke="#cfadff" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M199 384C308 446 237 589 426 594" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g transform="translate(426 594) scale(1)">
+      <g transform="rotate(2)">
+        <path d="M-9-6L0 0-9 6" stroke="#cfadff" stroke-width="2.9" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <text x="345" y="535" font-size="22" font-weight="600" text-anchor="middle" fill="#cfadff" letter-spacing="-0.48">Pause</text>
+    <path d="M426 624C248 656 122 625 132 526" stroke="#cfadff" stroke-width="9" opacity="0.055" fill="none"/>
+    <path d="M426 624C248 656 122 625 132 526" stroke="#cfadff" stroke-width="1.9" opacity="0.59" fill="none"/>
+    <g stroke-dasharray="34 393" opacity="0" style="animation:fly10 14s linear -0s infinite">
+      <path d="M426 624C248 656 122 625 132 526" stroke="#ffd28e" stroke-width="12.6" opacity="0.17" fill="none"/>
+      <path d="M426 624C248 656 122 625 132 526" stroke="#ffd28e" stroke-width="4.3" opacity="1" fill="none"/>
+      <path d="M426 624C248 656 122 625 132 526" stroke="#f4f8ff" stroke-width="2" opacity="0.95" fill="none"/>
+    </g>
+    <g transform="translate(132 526) scale(1)">
+      <g transform="rotate(-85)">
+        <path d="M-9-6L0 0-9 6" stroke="#cfadff" stroke-width="2.9" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <text x="279" y="680" font-size="22" font-weight="600" text-anchor="middle" fill="#cfadff" letter-spacing="-0.48">Decision</text>
+    <!-- Only the Lead delegates to the Cast. -->
+    <g transform="translate(488 123) scale(0.83)">
+      <ellipse cx="0" cy="68" rx="131" ry="21" fill="url(#rose)" opacity="0.42"/>
+      <ellipse cx="0" cy="68" rx="120" ry="14" fill="#fd875f" fill-opacity=".07" stroke="url(#drama)" stroke-width="1.4"/>
+      <path d="M-88 -105h8L44 65H-44Z" stroke="none" stroke-width="0" opacity="0.45" fill="url(#lamp)"/>
+      <ellipse cx="-84" cy="-105" rx="35" ry="35" fill="url(#gold)" opacity="0.52"/>
+      <g transform="translate(-84 -105) scale(0.94)">
+        <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+        <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#ffd28e" stroke-width="1" opacity="0.95" fill="#ffd28e"/>
+        <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+      <path d="M0 0Q-50 -25 -83 39" stroke="#ff9f97" stroke-width="1.8" opacity="0.74" fill="none" stroke-dasharray="3 6"/>
+      <g stroke-dasharray="15 122" opacity="0" style="animation:fly11 14s linear -0s infinite">
+        <path d="M0 0Q-50 -25 -83 39" stroke="#ffddaa" stroke-width="9.3" opacity="0.17" fill="none"/>
+        <path d="M0 0Q-50 -25 -83 39" stroke="#ffddaa" stroke-width="3.2" opacity="1" fill="none"/>
+        <path d="M0 0Q-50 -25 -83 39" stroke="#f4f8ff" stroke-width="1.4" opacity="0.95" fill="none"/>
+      </g>
+      <g stroke-dasharray="15 122" opacity="0" style="animation:fly12 14s linear -0s infinite">
+        <path d="M0 0Q-50 -25 -83 39" stroke="#ffddaa" stroke-width="9.3" opacity="0.17" fill="none"/>
+        <path d="M0 0Q-50 -25 -83 39" stroke="#ffddaa" stroke-width="3.2" opacity="1" fill="none"/>
+        <path d="M0 0Q-50 -25 -83 39" stroke="#f4f8ff" stroke-width="1.4" opacity="0.95" fill="none"/>
+      </g>
+      <ellipse cx="-83" cy="39" rx="41" ry="41" fill="url(#rose)" opacity="0.52"/>
+      <circle cx="-83" cy="39" r="24" fill="#291629" opacity="1" stroke="#ff9f97" stroke-width="2"/>
+      <g transform="translate(-83 40) scale(1)">
+        <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffbec6" stroke-width="2"/>
+        <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffbec6" stroke-width="2.3" opacity="1" fill="none"/>
+        <circle cx="0" cy="-13" r="1.9" fill="#ffbec6" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+      <path d="M80 -105h8L44 65H-44Z" stroke="none" stroke-width="0" opacity="0.45" fill="url(#lamp)"/>
+      <ellipse cx="84" cy="-105" rx="35" ry="35" fill="url(#gold)" opacity="0.52"/>
+      <g transform="translate(84 -105) scale(0.94)">
+        <ellipse cx="0" cy="0" rx="20" ry="20" fill="url(#gold)" opacity="0.55"/>
+        <path d="M-8 0Q0-.6 0-9Q.6 0 8 0Q0 .6 0 9Q-.6 0-8 0Z" stroke="#ffd28e" stroke-width="1" opacity="0.95" fill="#ffd28e"/>
+        <circle cx="0" cy="0" r="1.8" fill="white" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+      <path d="M0 0Q50 -25 83 39" stroke="#ff9f97" stroke-width="1.8" opacity="0.74" fill="none" stroke-dasharray="3 6"/>
+      <g stroke-dasharray="15 122" opacity="0" style="animation:fly13 14s linear -0s infinite">
+        <path d="M0 0Q50 -25 83 39" stroke="#ffddaa" stroke-width="9.3" opacity="0.17" fill="none"/>
+        <path d="M0 0Q50 -25 83 39" stroke="#ffddaa" stroke-width="3.2" opacity="1" fill="none"/>
+        <path d="M0 0Q50 -25 83 39" stroke="#f4f8ff" stroke-width="1.4" opacity="0.95" fill="none"/>
+      </g>
+      <g stroke-dasharray="15 122" opacity="0" style="animation:fly14 14s linear -0s infinite">
+        <path d="M0 0Q50 -25 83 39" stroke="#ffddaa" stroke-width="9.3" opacity="0.17" fill="none"/>
+        <path d="M0 0Q50 -25 83 39" stroke="#ffddaa" stroke-width="3.2" opacity="1" fill="none"/>
+        <path d="M0 0Q50 -25 83 39" stroke="#f4f8ff" stroke-width="1.4" opacity="0.95" fill="none"/>
+      </g>
+      <ellipse cx="83" cy="39" rx="41" ry="41" fill="url(#rose)" opacity="0.52"/>
+      <circle cx="83" cy="39" r="24" fill="#291629" opacity="1" stroke="#ff9f97" stroke-width="2"/>
+      <g transform="translate(83 40) scale(1)">
+        <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffbec6" stroke-width="2"/>
+        <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffbec6" stroke-width="2.3" opacity="1" fill="none"/>
+        <circle cx="0" cy="-13" r="1.9" fill="#ffbec6" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+      <ellipse cx="0" cy="0" rx="74" ry="74" fill="url(#rose)" opacity="0.62"/>
+      <circle cx="0" cy="0" r="45" fill="none" opacity="0.62" stroke="#ff9f97" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="39" fill="#321a2a" opacity="1" stroke="#ff9f97" stroke-width="2.5"/>
+      <g transform="translate(0 2) scale(1.68)">
+        <rect x="-12" y="-8" width="24" height="17" rx="5" fill="none" opacity="1" stroke="#ffccc0" stroke-width="2"/>
+        <path d="M-5-1V2 M5-1V2 M0-12V-8 M-15-2V3 M15-2V3" stroke="#ffccc0" stroke-width="2.3" opacity="1" fill="none"/>
+        <circle cx="0" cy="-13" r="1.9" fill="#ffccc0" opacity="1" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+    <text x="488" y="229" font-size="30" font-weight="700" text-anchor="middle" fill="#ff9f97" letter-spacing="-0.87">Lead + Cast</text>
+    <g transform="translate(134 351) scale(0.91)">
+      <circle cx="0" cy="0" r="73" fill="none" opacity="0.36" stroke="#ffd28e" stroke-width="1"/>
+      <circle cx="0" cy="0" r="79" fill="none" opacity="0.41" stroke="#ffd28e" stroke-width="1.7" stroke-dasharray="1 9"/>
+      <ellipse cx="0" cy="0" rx="90" ry="85" fill="url(#gold)" opacity="0.6"/>
+      <circle cx="0" cy="0" r="66" fill="#231422" opacity="1" stroke="#ffd28e" stroke-width="2.5"/>
+      <circle cx="0" cy="0" r="60" fill="none" opacity="0.36" stroke="#ffd28e" stroke-width="1"/>
+      <ellipse cx="0" cy="4" rx="62" ry="62" fill="url(#gold)" opacity="0.26"/>
+      <path d="M-31 -2V-7A31 31 0 0 1 31 -7V-2" stroke="#ffd28e" stroke-width="4" opacity="1" fill="none"/>
+      <rect x="-24" y="-21" width="48" height="40" rx="12" fill="#302033" opacity="1" stroke="#fff3dc" stroke-width="3.2"/>
+      <rect x="-37" y="-8" width="9" height="20" rx="4" fill="#ffc27b" opacity="1" stroke="none" stroke-width="1"/>
+      <rect x="28" y="-8" width="9" height="20" rx="4" fill="#ffc27b" opacity="1" stroke="none" stroke-width="1"/>
+      <path d="M-8 -6V2M8 -6V2" stroke="#fff3dc" stroke-width="4.2" opacity="1" fill="none"/>
+      <path d="M32 11V15Q32 31 15 31H6" stroke="#ffd28e" stroke-width="3.6" opacity="1" fill="none"/>
+      <rect x="-5" y="27" width="14" height="8" rx="4" fill="#fff3dc" opacity="1" stroke="none" stroke-width="1"/>
+      <ellipse cx="68.3" cy="-25.7" rx="14" ry="14" fill="url(#gold)" opacity="0.8"/>
+      <circle cx="68.3" cy="-25.7" r="3" fill="#ffd28e" opacity="1" stroke="none" stroke-width="1"/>
+      <circle cx="68.3" cy="-25.7" r="1.8" fill="#f4f8ff" opacity="1" stroke="none" stroke-width="1"/>
+      <ellipse cx="39.4" cy="61.4" rx="14" ry="14" fill="url(#gold)" opacity="0.8"/>
+      <circle cx="39.4" cy="61.4" r="3" fill="#ffd28e" opacity="1" stroke="none" stroke-width="1"/>
+      <circle cx="39.4" cy="61.4" r="1.8" fill="#f4f8ff" opacity="1" stroke="none" stroke-width="1"/>
+      <ellipse cx="-69.3" cy="23.1" rx="14" ry="14" fill="url(#gold)" opacity="0.8"/>
+      <circle cx="-69.3" cy="23.1" r="3" fill="#ffd28e" opacity="1" stroke="none" stroke-width="1"/>
+      <circle cx="-69.3" cy="23.1" r="1.8" fill="#f4f8ff" opacity="1" stroke="none" stroke-width="1"/>
+      <ellipse cx="-44.9" cy="-57.6" rx="14" ry="14" fill="url(#gold)" opacity="0.8"/>
+      <circle cx="-44.9" cy="-57.6" r="3" fill="#ffd28e" opacity="1" stroke="none" stroke-width="1"/>
+      <circle cx="-44.9" cy="-57.6" r="1.8" fill="#f4f8ff" opacity="1" stroke="none" stroke-width="1"/>
+    </g>
+    <text x="134" y="462" font-size="29" font-weight="700" text-anchor="middle" fill="#ffd28e" letter-spacing="-0.87">Stage Manager</text>
+    <text x="134" y="496" font-size="22" font-weight="500" text-anchor="middle" fill="#f4d3b6" letter-spacing="-0.32" class="mono">progress.md</text>
+    <g transform="translate(488 364) scale(1)">
+      <circle cx="0" cy="0" r="51" fill="none" opacity="0.36" stroke="#77f6d4" stroke-width="1"/>
+      <circle cx="0" cy="0" r="57" fill="none" opacity="0.41" stroke="#77f6d4" stroke-width="1.7" stroke-dasharray="1 9"/>
+      <circle cx="0" cy="0" r="45" fill="#122631" opacity="1" stroke="#77f6d4" stroke-width="2.3"/>
+      <ellipse cx="0" cy="0" rx="50" ry="50" fill="url(#gem)" opacity="0.17"/>
+      <rect x="-18" y="-22" width="36" height="46" rx="6" fill="none" opacity="1" stroke="#bfffea" stroke-width="2.6"/>
+      <rect x="-8" y="-26" width="16" height="8" rx="3" fill="#173637" opacity="1" stroke="#bfffea" stroke-width="2.4"/>
+      <path d="M-12 -8l2.6 2.4 4-5" stroke="#77f6d4" stroke-width="2.5" opacity="1" fill="none"/>
+      <path d="M1 -8h10" stroke="#fff3dc" stroke-width="2" opacity="1" fill="none"/>
+      <path d="M-12 3l2.6 2.4 4-5" stroke="#77f6d4" stroke-width="2.5" opacity="1" fill="none"/>
+      <path d="M1 3h10" stroke="#fff3dc" stroke-width="2" opacity="1" fill="none"/>
+      <path d="M-12 14l2.6 2.4 4-5" stroke="#77f6d4" stroke-width="2.5" opacity="1" fill="none"/>
+      <path d="M1 14h10" stroke="#fff3dc" stroke-width="2" opacity="1" fill="none"/>
+    </g>
+    <g transform="translate(524 394) scale(1)">
+      <g opacity="0" style="animation:failure 14s ease-in-out infinite">
+        <ellipse cx="0" cy="0" rx="45" ry="45" fill="url(#rose)" opacity="0.65"/>
+        <circle cx="0" cy="0" r="18" fill="#221525" opacity="1" stroke="#ff727e" stroke-width="2"/>
+        <path d="M-5 -5L5 5M5 -5L-5 5" stroke="#ff727e" stroke-width="3.5" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(524 394) scale(1)">
+      <g opacity="0" style="animation:success 14s ease-in-out infinite">
+        <ellipse cx="0" cy="0" rx="45" ry="45" fill="url(#gem)" opacity="0.65"/>
+        <circle cx="0" cy="0" r="18" fill="#221525" opacity="1" stroke="#77f6d4" stroke-width="2"/>
+        <path d="M-7 0L-2 5L7 -6" stroke="#77f6d4" stroke-width="3.5" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <text x="488" y="463" font-size="30" font-weight="700" text-anchor="middle" fill="#77f6d4" letter-spacing="-0.87">Checklist Agent</text>
+    <g transform="translate(488 609) scale(1)">
+      <circle cx="0" cy="0" r="51" fill="none" opacity="0.36" stroke="#cfadff" stroke-width="1"/>
+      <circle cx="0" cy="0" r="57" fill="none" opacity="0.41" stroke="#cfadff" stroke-width="1.7" stroke-dasharray="1 9"/>
+      <circle cx="0" cy="0" r="45" fill="#261a38" opacity="1" stroke="#cfadff" stroke-width="2.1"/>
+      <ellipse cx="0" cy="0" rx="57" ry="57" fill="url(#plum)" opacity="0.38"/>
+      <g transform="translate(0 -1) scale(1.875)">
+        <path d="M-5-6a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M-10 11V9A7 7 0 0 1-3 2H3A7 7 0 0 1 10 9V11" stroke="#efdcff" stroke-width="1.9" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(524 641) scale(1)">
+      <ellipse cx="0" cy="0" rx="40" ry="40" fill="url(#gold)" opacity="0.59"/>
+      <circle cx="0" cy="0" r="19" fill="#311927" opacity="1" stroke="#ffd28e" stroke-width="1.8"/>
+      <g transform="translate(0 0) scale(0.8333333333333334)">
+        <path d="M-6-3V-6A6 6 0 0 1 6-6V-3M-8-3H8Q10-3 10-1V9Q10 11 8 11H-8Q-10 11-10 9V-1Q-10-3-8-3ZM0 3V6" stroke="#ffd28e" stroke-width="1.9" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <g opacity="0" style="animation:approval 14s ease-in-out infinite">
+      <g transform="translate(524 641) scale(1)">
+        <ellipse cx="0" cy="0" rx="60" ry="60" fill="url(#gold)" opacity="0.83"/>
+        <ellipse cx="0" cy="0" rx="40" ry="40" fill="url(#gold)" opacity="0.59"/>
+        <circle cx="0" cy="0" r="19" fill="#311927" opacity="1" stroke="#ffd28e" stroke-width="1.8"/>
+        <g transform="translate(0 0) scale(0.8333333333333334)">
+          <path d="M-6-3V-6A6 6 0 0 1 6-6V-3M-8-3H8Q10-3 10-1V9Q10 11 8 11H-8Q-10 11-10 9V-1Q-10-3-8-3ZM0 3V6" stroke="#ffd28e" stroke-width="1.9" opacity="1" fill="none"/>
+        </g>
+        <circle cx="0" cy="0" r="25" fill="none" opacity="1" stroke="#ffd28e" stroke-width="1.8"/>
+      </g>
+    </g>
+    <text x="488" y="708" font-size="31" font-weight="700" text-anchor="middle" fill="#cfadff" letter-spacing="-0.87">Director</text>
+    <text x="488" y="740" font-size="22" font-weight="500" text-anchor="middle" fill="#e4d5f5" letter-spacing="-0.55">Human at the Gate</text>
+    <rect x="0" y="772" width="640" height="85" rx="0" fill="url(#bottom)" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M1 772h637l.01 .1" stroke="url(#drama)" stroke-width="1.5" opacity="0.8" fill="none"/>
+    <g opacity="0" style="animation:cue1 14s ease-in-out infinite">
+      <rect x="19" y="792" width="98" height="52" rx="15" fill="#ff9f97" opacity="0.13" stroke="none" stroke-width="1"/>
+      <rect x="19" y="792" width="98" height="52" rx="15" fill="none" opacity="0.52" stroke="#ff9f97" stroke-width="1.3"/>
+      <ellipse cx="68" cy="818" rx="49" ry="33" fill="url(#gold)" opacity="0.08"/>
+    </g>
+    <text x="68" y="826" font-size="23" font-weight="600" text-anchor="middle" fill="#ff9f97" letter-spacing="-0.38">Assign</text>
+    <g transform="translate(130 818) scale(1)">
+      <path d="M-3-5L2 0-3 5" stroke="#bd91a0" stroke-width="2.3" opacity="0.9" fill="none"/>
+    </g>
+    <g opacity="0" style="animation:cue2 14s ease-in-out infinite">
+      <rect x="145" y="792" width="94" height="52" rx="15" fill="#77f6d4" opacity="0.13" stroke="none" stroke-width="1"/>
+      <rect x="145" y="792" width="94" height="52" rx="15" fill="none" opacity="0.52" stroke="#77f6d4" stroke-width="1.3"/>
+      <ellipse cx="192" cy="818" rx="47" ry="33" fill="url(#gold)" opacity="0.08"/>
+    </g>
+    <text x="192" y="826" font-size="23" font-weight="600" text-anchor="middle" fill="#77f6d4" letter-spacing="-0.38">Check</text>
+    <g transform="translate(251.5 818) scale(1)">
+      <path d="M-3-5L2 0-3 5" stroke="#bd91a0" stroke-width="2.3" opacity="0.9" fill="none"/>
+    </g>
+    <g opacity="0" style="animation:cue3 14s ease-in-out infinite">
+      <rect x="266" y="792" width="90" height="52" rx="15" fill="#ff727e" opacity="0.13" stroke="none" stroke-width="1"/>
+      <rect x="266" y="792" width="90" height="52" rx="15" fill="none" opacity="0.52" stroke="#ff727e" stroke-width="1.3"/>
+      <ellipse cx="311" cy="818" rx="45" ry="33" fill="url(#gold)" opacity="0.08"/>
+    </g>
+    <text x="311" y="826" font-size="23" font-weight="600" text-anchor="middle" fill="#ff727e" letter-spacing="-0.38">Retry</text>
+    <g transform="translate(379 818) scale(1)">
+      <path d="M-3-5L2 0-3 5" stroke="#bd91a0" stroke-width="2.3" opacity="0.9" fill="none"/>
+    </g>
+    <g opacity="0" style="animation:cue4 14s ease-in-out infinite">
+      <rect x="390" y="792" width="114" height="52" rx="15" fill="#77f6d4" opacity="0.13" stroke="none" stroke-width="1"/>
+      <rect x="390" y="792" width="114" height="52" rx="15" fill="none" opacity="0.52" stroke="#77f6d4" stroke-width="1.3"/>
+      <ellipse cx="447" cy="818" rx="57" ry="33" fill="url(#gold)" opacity="0.08"/>
+    </g>
+    <text x="447" y="826" font-size="23" font-weight="600" text-anchor="middle" fill="#77f6d4" letter-spacing="-0.38">Recheck</text>
+    <g transform="translate(512.5 818) scale(1)">
+      <path d="M-3-5L2 0-3 5" stroke="#bd91a0" stroke-width="2.3" opacity="0.9" fill="none"/>
+    </g>
+    <g opacity="0" style="animation:cue5 14s ease-in-out infinite">
+      <rect x="537" y="792" width="82" height="52" rx="15" fill="#ffd28e" opacity="0.13" stroke="none" stroke-width="1"/>
+      <rect x="537" y="792" width="82" height="52" rx="15" fill="none" opacity="0.52" stroke="#ffd28e" stroke-width="1.3"/>
+      <ellipse cx="578" cy="818" rx="41" ry="33" fill="url(#gold)" opacity="0.08"/>
+    </g>
+    <text x="578" y="826" font-size="23" font-weight="600" text-anchor="middle" fill="#ffd28e" letter-spacing="-0.38">Gate</text>
+  </g>
+  <rect x="1" y="1" width="638" height="856" rx="21" fill="none" opacity="1" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>

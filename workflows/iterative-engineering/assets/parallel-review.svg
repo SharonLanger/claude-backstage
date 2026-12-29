@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="416" viewBox="0 0 1120 416" role="img" aria-labelledby="title desc">
+  <title id="title">Eight parallel reviews, one scorecard</title>
+  <desc id="desc">The Review Skill Agent dispatches one reviewer per dimension. After all eight scores arrive, the Protocol Verifier compares handoffs. Synthesis combines the findings without changing the scores.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1120" height="416" rx="22"/>
+    </clipPath>
+    <linearGradient id="ink" x1="0" x2="1" y1="0" y2=".45">
+      <stop offset="0%" stop-color="#091328"/>
+      <stop offset="58%" stop-color="#080f20"/>
+      <stop offset="100%" stop-color="#0c1127"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop offset="0%" stop-color="#38516a"/>
+      <stop offset="50%" stop-color="#273850"/>
+      <stop offset="100%" stop-color="#524473"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#8ca9e0" stroke-width="1" fill="none" opacity=".13"/>
+    </pattern>
+    <radialGradient id="aqua">
+      <stop offset="0%" stop-color="#00baff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00baff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="plum">
+      <stop offset="0%" stop-color="#9045ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#9045ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gold">
+      <stop offset="0%" stop-color="#ff9c43" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff9c43" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gem">
+      <stop offset="0%" stop-color="#6bf4cb" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#6bf4cb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rise">
+      <stop offset="0%" stop-color="#65e6ff"/>
+      <stop offset="100%" stop-color="#ba9bff"/>
+    </linearGradient>
+    <linearGradient id="fall">
+      <stop offset="0%" stop-color="#ba9bff"/>
+      <stop offset="100%" stop-color="#ffc27b"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes breathe{0%,100%{opacity:.4}50%{opacity:1}}
+    @keyframes fly1{0%,3%{stroke-dashoffset:26px;opacity:0}4%{opacity:1}19%{opacity:1}20%,100%{stroke-dashoffset:-243px;opacity:0}}
+    @keyframes fly2{0%,39%{stroke-dashoffset:24px;opacity:0}40%{opacity:1}55%{opacity:1}56%,100%{stroke-dashoffset:-247px;opacity:0}}
+    @keyframes on3{0%,18%{opacity:0}19.5%,40.5%{opacity:1}42%,100%{opacity:0}}
+    @keyframes fly4{0%,3%{stroke-dashoffset:26px;opacity:0}4%{opacity:1}19%{opacity:1}20%,100%{stroke-dashoffset:-210px;opacity:0}}
+    @keyframes fly5{0%,36%{stroke-dashoffset:24px;opacity:0}37%{opacity:1}52%{opacity:1}53%,100%{stroke-dashoffset:-214px;opacity:0}}
+    @keyframes on6{0%,18%{opacity:0}19.5%,37.5%{opacity:1}39%,100%{opacity:0}}
+    @keyframes fly7{0%,3%{stroke-dashoffset:26px;opacity:0}4%{opacity:1}19%{opacity:1}20%,100%{stroke-dashoffset:-183px;opacity:0}}
+    @keyframes fly8{0%,41%{stroke-dashoffset:24px;opacity:0}42%{opacity:1}57%{opacity:1}58%,100%{stroke-dashoffset:-188px;opacity:0}}
+    @keyframes on9{0%,18%{opacity:0}19.5%,42.5%{opacity:1}44%,100%{opacity:0}}
+    @keyframes fly10{0%,3%{stroke-dashoffset:26px;opacity:0}4%{opacity:1}19%{opacity:1}20%,100%{stroke-dashoffset:-167px;opacity:0}}
+    @keyframes fly11{0%,32%{stroke-dashoffset:24px;opacity:0}33%{opacity:1}48%{opacity:1}49%,100%{stroke-dashoffset:-173px;opacity:0}}
+    @keyframes on12{0%,18%{opacity:0}19.5%,33.5%{opacity:1}35%,100%{opacity:0}}
+    @keyframes fly13{0%,3%{stroke-dashoffset:26px;opacity:0}4%{opacity:1}19%{opacity:1}20%,100%{stroke-dashoffset:-169px;opacity:0}}
+    @keyframes fly14{0%,37%{stroke-dashoffset:24px;opacity:0}38%{opacity:1}53%{opacity:1}54%,100%{stroke-dashoffset:-175px;opacity:0}}
+    @keyframes on15{0%,18%{opacity:0}19.5%,38.5%{opacity:1}40%,100%{opacity:0}}
+    @keyframes fly16{0%,3%{stroke-dashoffset:26px;opacity:0}4%{opacity:1}19%{opacity:1}20%,100%{stroke-dashoffset:-188px;opacity:0}}
+    @keyframes fly17{0%,40%{stroke-dashoffset:24px;opacity:0}41%{opacity:1}56%{opacity:1}57%,100%{stroke-dashoffset:-193px;opacity:0}}
+    @keyframes on18{0%,18%{opacity:0}19.5%,41.5%{opacity:1}43%,100%{opacity:0}}
+    @keyframes fly19{0%,3%{stroke-dashoffset:26px;opacity:0}4%{opacity:1}19%{opacity:1}20%,100%{stroke-dashoffset:-216px;opacity:0}}
+    @keyframes fly20{0%,35%{stroke-dashoffset:24px;opacity:0}36%{opacity:1}51%{opacity:1}52%,100%{stroke-dashoffset:-221px;opacity:0}}
+    @keyframes on21{0%,18%{opacity:0}19.5%,36.5%{opacity:1}38%,100%{opacity:0}}
+    @keyframes fly22{0%,3%{stroke-dashoffset:26px;opacity:0}4%{opacity:1}19%{opacity:1}20%,100%{stroke-dashoffset:-250px;opacity:0}}
+    @keyframes fly23{0%,42%{stroke-dashoffset:24px;opacity:0}43%{opacity:1}58%{opacity:1}59%,100%{stroke-dashoffset:-255px;opacity:0}}
+    @keyframes on24{0%,18%{opacity:0}19.5%,43.5%{opacity:1}45%,100%{opacity:0}}
+    @keyframes fly25{0%,70%{stroke-dashoffset:28px;opacity:0}71%{opacity:1}85%{opacity:1}86%,100%{stroke-dashoffset:-140px;opacity:0}}
+    @keyframes on26{0%{opacity:0}1.5%,16.5%{opacity:1}18%,100%{opacity:0}}
+    @keyframes on27{0%,58%{opacity:0}59.5%,73.5%{opacity:1}75%,100%{opacity:0}}
+    @keyframes on28{0%,85%{opacity:0}86.5%,98.5%{opacity:1}100%{opacity:0}}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="1120" height="416" rx="22" fill="url(#ink)" opacity="1" stroke="none" stroke-width="1"/>
+    <ellipse cx="95" cy="213" rx="350" ry="265" fill="url(#aqua)" opacity="0.14"/>
+    <ellipse cx="419" cy="157" rx="296" ry="286" fill="url(#plum)" opacity="0.19"/>
+    <ellipse cx="804" cy="207" rx="223" ry="217" fill="url(#gold)" opacity="0.107"/>
+    <ellipse cx="1013" cy="208" rx="204" ry="229" fill="url(#gem)" opacity="0.11"/>
+    <rect x="0" y="0" width="1120" height="416" rx="0" fill="url(#grid)" opacity="0.44" stroke="none" stroke-width="1"/>
+    <g style="animation:breathe 5s ease-in-out -0s infinite">
+      <path d="M316 367h.01M746 107h.01M386 217h.01M612 337h.01M891 310h.01M101 391h.01M1098 299h.01M1077 115h.01M785 247h.01M477 282h.01M275 64h.01M121 374h.01M389 332h.01M917 277h.01M467 386h.01M1099 290h.01M310 272h.01M856 343h.01M993 364h.01M153 147h.01M201 191h.01" stroke="#c2d1eb" stroke-width="1.3" opacity="0.5" fill="none"/>
+    </g>
+    <g style="animation:breathe 6s ease-in-out -2s infinite">
+      <path d="M786 373h.01M411 282h.01M888 329h.01M895 224h.01M286 106h.01M757 127h.01M160 322h.01M498 344h.01M616 242h.01M274 306h.01M915 363h.01M560 182h.01M975 348h.01M928 341h.01M1060 370h.01M437 221h.01M513 125h.01M345 294h.01M770 291h.01M112 224h.01M257 263h.01" stroke="#65e6ff" stroke-width="1.7" opacity="0.4" fill="none"/>
+    </g>
+    <g style="animation:breathe 7s ease-in-out -4s infinite">
+      <path d="M365 178h.01M161 288h.01M800 392h.01M534 233h.01M365 130h.01M657 250h.01M404 360h.01M334 134h.01M1069 233h.01M294 94h.01M995 293h.01M483 26h.01M178 144h.01M809 162h.01M320 80h.01M256 98h.01M21 234h.01M573 183h.01M559 393h.01M924 233h.01M511 241h.01" stroke="#ba9bff" stroke-width="2.2" opacity="0.3" fill="none"/>
+    </g>
+    <path d="M86 374h6M89 371v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M246 80h6M249 77v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M677 308h6M680 305v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M1001 357h6M1004 354v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M1048 75h6M1051 72v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M827 92h6M830 89v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <path d="M37 47h6M40 44v6" stroke="#c2d1eb" stroke-width="1.2" opacity="0.68" fill="none"/>
+    <!-- Eight reviewers score independently. The protocol check starts after all eight. -->
+    <path d="M124 203C229 203 213 47 289 47" stroke="url(#rise)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M124 203C229 203 213 47 289 47" stroke="url(#rise)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="26 271" opacity="0" style="animation:fly1 12s linear -0s infinite">
+      <path d="M124 203C229 203 213 47 289 47" stroke="#65e6ff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M124 203C229 203 213 47 289 47" stroke="#65e6ff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M124 203C229 203 213 47 289 47" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M597 47C695 47 678 203 768 203" stroke="url(#fall)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M597 47C695 47 678 203 768 203" stroke="url(#fall)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="24 273" opacity="0" style="animation:fly2 12s linear -0s infinite">
+      <path d="M597 47C695 47 678 203 768 203" stroke="#ba9bff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M597 47C695 47 678 203 768 203" stroke="#ba9bff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M597 47C695 47 678 203 768 203" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <rect x="289" y="28.5" width="308" height="37" rx="11" fill="#191b37" opacity="1" stroke="#51477e" stroke-width="1"/>
+    <g opacity="0" style="animation:on3 12s ease-in-out -0s infinite">
+      <rect x="289" y="28.5" width="308" height="37" rx="11" fill="#32265a" opacity="1" stroke="#ba9bff" stroke-width="1.6"/>
+    </g>
+    <text x="304" y="53" font-size="16" font-weight="700" text-anchor="start" fill="#c5afff" letter-spacing="0.5" class="mono">D1</text>
+    <path d="M338 37v20" stroke="#514278" stroke-width="1.2" opacity="1" fill="none"/>
+    <text x="351" y="53.8" font-size="19" font-weight="500" text-anchor="start" fill="#f4f8ff" letter-spacing="-0.18">Structural clarity</text>
+    <circle cx="289" cy="47" r="3.4" fill="#65e6ff" opacity="1" stroke="none" stroke-width="1"/>
+    <circle cx="597" cy="47" r="3.4" fill="#ba9bff" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M124 203C229 203 213 93 289 93" stroke="url(#rise)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M124 203C229 203 213 93 289 93" stroke="url(#rise)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="26 238" opacity="0" style="animation:fly4 12s linear -0s infinite">
+      <path d="M124 203C229 203 213 93 289 93" stroke="#65e6ff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M124 203C229 203 213 93 289 93" stroke="#65e6ff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M124 203C229 203 213 93 289 93" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M597 93C695 93 678 203 768 203" stroke="url(#fall)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M597 93C695 93 678 203 768 203" stroke="url(#fall)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="24 240" opacity="0" style="animation:fly5 12s linear -0s infinite">
+      <path d="M597 93C695 93 678 203 768 203" stroke="#ba9bff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M597 93C695 93 678 203 768 203" stroke="#ba9bff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M597 93C695 93 678 203 768 203" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <rect x="289" y="74.5" width="308" height="37" rx="11" fill="#191b37" opacity="1" stroke="#51477e" stroke-width="1"/>
+    <g opacity="0" style="animation:on6 12s ease-in-out -0s infinite">
+      <rect x="289" y="74.5" width="308" height="37" rx="11" fill="#32265a" opacity="1" stroke="#ba9bff" stroke-width="1.6"/>
+    </g>
+    <text x="304" y="99" font-size="16" font-weight="700" text-anchor="start" fill="#c5afff" letter-spacing="0.5" class="mono">D2</text>
+    <path d="M338 83v20" stroke="#514278" stroke-width="1.2" opacity="1" fill="none"/>
+    <text x="351" y="99.8" font-size="19" font-weight="500" text-anchor="start" fill="#f4f8ff" letter-spacing="-0.18">Single source of truth</text>
+    <circle cx="289" cy="93" r="3.4" fill="#65e6ff" opacity="1" stroke="none" stroke-width="1"/>
+    <circle cx="597" cy="93" r="3.4" fill="#ba9bff" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M124 203C229 203 213 139 289 139" stroke="url(#rise)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M124 203C229 203 213 139 289 139" stroke="url(#rise)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="26 211" opacity="0" style="animation:fly7 12s linear -0s infinite">
+      <path d="M124 203C229 203 213 139 289 139" stroke="#65e6ff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M124 203C229 203 213 139 289 139" stroke="#65e6ff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M124 203C229 203 213 139 289 139" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M597 139C695 139 678 203 768 203" stroke="url(#fall)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M597 139C695 139 678 203 768 203" stroke="url(#fall)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="24 214" opacity="0" style="animation:fly8 12s linear -0s infinite">
+      <path d="M597 139C695 139 678 203 768 203" stroke="#ba9bff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M597 139C695 139 678 203 768 203" stroke="#ba9bff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M597 139C695 139 678 203 768 203" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <rect x="289" y="120.5" width="308" height="37" rx="11" fill="#191b37" opacity="1" stroke="#51477e" stroke-width="1"/>
+    <g opacity="0" style="animation:on9 12s ease-in-out -0s infinite">
+      <rect x="289" y="120.5" width="308" height="37" rx="11" fill="#32265a" opacity="1" stroke="#ba9bff" stroke-width="1.6"/>
+    </g>
+    <text x="304" y="145" font-size="16" font-weight="700" text-anchor="start" fill="#c5afff" letter-spacing="0.5" class="mono">D3</text>
+    <path d="M338 129v20" stroke="#514278" stroke-width="1.2" opacity="1" fill="none"/>
+    <text x="351" y="145.8" font-size="19" font-weight="500" text-anchor="start" fill="#f4f8ff" letter-spacing="-0.18">Token efficiency</text>
+    <circle cx="289" cy="139" r="3.4" fill="#65e6ff" opacity="1" stroke="none" stroke-width="1"/>
+    <circle cx="597" cy="139" r="3.4" fill="#ba9bff" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M124 203C229 203 213 185 289 185" stroke="url(#rise)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M124 203C229 203 213 185 289 185" stroke="url(#rise)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="26 195" opacity="0" style="animation:fly10 12s linear -0s infinite">
+      <path d="M124 203C229 203 213 185 289 185" stroke="#65e6ff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M124 203C229 203 213 185 289 185" stroke="#65e6ff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M124 203C229 203 213 185 289 185" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M597 185C695 185 678 203 768 203" stroke="url(#fall)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M597 185C695 185 678 203 768 203" stroke="url(#fall)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="24 199" opacity="0" style="animation:fly11 12s linear -0s infinite">
+      <path d="M597 185C695 185 678 203 768 203" stroke="#ba9bff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M597 185C695 185 678 203 768 203" stroke="#ba9bff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M597 185C695 185 678 203 768 203" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <rect x="289" y="166.5" width="308" height="37" rx="11" fill="#191b37" opacity="1" stroke="#51477e" stroke-width="1"/>
+    <g opacity="0" style="animation:on12 12s ease-in-out -0s infinite">
+      <rect x="289" y="166.5" width="308" height="37" rx="11" fill="#32265a" opacity="1" stroke="#ba9bff" stroke-width="1.6"/>
+    </g>
+    <text x="304" y="191" font-size="16" font-weight="700" text-anchor="start" fill="#c5afff" letter-spacing="0.5" class="mono">D4</text>
+    <path d="M338 175v20" stroke="#514278" stroke-width="1.2" opacity="1" fill="none"/>
+    <text x="351" y="191.8" font-size="19" font-weight="500" text-anchor="start" fill="#f4f8ff" letter-spacing="-0.18">Flow coherence</text>
+    <circle cx="289" cy="185" r="3.4" fill="#65e6ff" opacity="1" stroke="none" stroke-width="1"/>
+    <circle cx="597" cy="185" r="3.4" fill="#ba9bff" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M124 203C229 203 213 231 289 231" stroke="url(#rise)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M124 203C229 203 213 231 289 231" stroke="url(#rise)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="26 197" opacity="0" style="animation:fly13 12s linear -0s infinite">
+      <path d="M124 203C229 203 213 231 289 231" stroke="#65e6ff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M124 203C229 203 213 231 289 231" stroke="#65e6ff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M124 203C229 203 213 231 289 231" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M597 231C695 231 678 203 768 203" stroke="url(#fall)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M597 231C695 231 678 203 768 203" stroke="url(#fall)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="24 201" opacity="0" style="animation:fly14 12s linear -0s infinite">
+      <path d="M597 231C695 231 678 203 768 203" stroke="#ba9bff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M597 231C695 231 678 203 768 203" stroke="#ba9bff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M597 231C695 231 678 203 768 203" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <rect x="289" y="212.5" width="308" height="37" rx="11" fill="#191b37" opacity="1" stroke="#51477e" stroke-width="1"/>
+    <g opacity="0" style="animation:on15 12s ease-in-out -0s infinite">
+      <rect x="289" y="212.5" width="308" height="37" rx="11" fill="#32265a" opacity="1" stroke="#ba9bff" stroke-width="1.6"/>
+    </g>
+    <text x="304" y="237" font-size="16" font-weight="700" text-anchor="start" fill="#c5afff" letter-spacing="0.5" class="mono">D5</text>
+    <path d="M338 221v20" stroke="#514278" stroke-width="1.2" opacity="1" fill="none"/>
+    <text x="351" y="237.8" font-size="19" font-weight="500" text-anchor="start" fill="#f4f8ff" letter-spacing="-0.18">Scenario completeness</text>
+    <circle cx="289" cy="231" r="3.4" fill="#65e6ff" opacity="1" stroke="none" stroke-width="1"/>
+    <circle cx="597" cy="231" r="3.4" fill="#ba9bff" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M124 203C229 203 213 277 289 277" stroke="url(#rise)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M124 203C229 203 213 277 289 277" stroke="url(#rise)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="26 216" opacity="0" style="animation:fly16 12s linear -0s infinite">
+      <path d="M124 203C229 203 213 277 289 277" stroke="#65e6ff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M124 203C229 203 213 277 289 277" stroke="#65e6ff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M124 203C229 203 213 277 289 277" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M597 277C695 277 678 203 768 203" stroke="url(#fall)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M597 277C695 277 678 203 768 203" stroke="url(#fall)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="24 219" opacity="0" style="animation:fly17 12s linear -0s infinite">
+      <path d="M597 277C695 277 678 203 768 203" stroke="#ba9bff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M597 277C695 277 678 203 768 203" stroke="#ba9bff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M597 277C695 277 678 203 768 203" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <rect x="289" y="258.5" width="308" height="37" rx="11" fill="#191b37" opacity="1" stroke="#51477e" stroke-width="1"/>
+    <g opacity="0" style="animation:on18 12s ease-in-out -0s infinite">
+      <rect x="289" y="258.5" width="308" height="37" rx="11" fill="#32265a" opacity="1" stroke="#ba9bff" stroke-width="1.6"/>
+    </g>
+    <text x="304" y="283" font-size="16" font-weight="700" text-anchor="start" fill="#c5afff" letter-spacing="0.5" class="mono">D6</text>
+    <path d="M338 267v20" stroke="#514278" stroke-width="1.2" opacity="1" fill="none"/>
+    <text x="351" y="283.8" font-size="19" font-weight="500" text-anchor="start" fill="#f4f8ff" letter-spacing="-0.18">Contract stability</text>
+    <circle cx="289" cy="277" r="3.4" fill="#65e6ff" opacity="1" stroke="none" stroke-width="1"/>
+    <circle cx="597" cy="277" r="3.4" fill="#ba9bff" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M124 203C229 203 213 323 289 323" stroke="url(#rise)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M124 203C229 203 213 323 289 323" stroke="url(#rise)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="26 244" opacity="0" style="animation:fly19 12s linear -0s infinite">
+      <path d="M124 203C229 203 213 323 289 323" stroke="#65e6ff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M124 203C229 203 213 323 289 323" stroke="#65e6ff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M124 203C229 203 213 323 289 323" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M597 323C695 323 678 203 768 203" stroke="url(#fall)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M597 323C695 323 678 203 768 203" stroke="url(#fall)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="24 247" opacity="0" style="animation:fly20 12s linear -0s infinite">
+      <path d="M597 323C695 323 678 203 768 203" stroke="#ba9bff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M597 323C695 323 678 203 768 203" stroke="#ba9bff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M597 323C695 323 678 203 768 203" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <rect x="289" y="304.5" width="308" height="37" rx="11" fill="#191b37" opacity="1" stroke="#51477e" stroke-width="1"/>
+    <g opacity="0" style="animation:on21 12s ease-in-out -0s infinite">
+      <rect x="289" y="304.5" width="308" height="37" rx="11" fill="#32265a" opacity="1" stroke="#ba9bff" stroke-width="1.6"/>
+    </g>
+    <text x="304" y="329" font-size="16" font-weight="700" text-anchor="start" fill="#c5afff" letter-spacing="0.5" class="mono">D7</text>
+    <path d="M338 313v20" stroke="#514278" stroke-width="1.2" opacity="1" fill="none"/>
+    <text x="351" y="329.8" font-size="19" font-weight="500" text-anchor="start" fill="#f4f8ff" letter-spacing="-0.18">Restriction consistency</text>
+    <circle cx="289" cy="323" r="3.4" fill="#65e6ff" opacity="1" stroke="none" stroke-width="1"/>
+    <circle cx="597" cy="323" r="3.4" fill="#ba9bff" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M124 203C229 203 213 369 289 369" stroke="url(#rise)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M124 203C229 203 213 369 289 369" stroke="url(#rise)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="26 278" opacity="0" style="animation:fly22 12s linear -0s infinite">
+      <path d="M124 203C229 203 213 369 289 369" stroke="#65e6ff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M124 203C229 203 213 369 289 369" stroke="#65e6ff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M124 203C229 203 213 369 289 369" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <path d="M597 369C695 369 678 203 768 203" stroke="url(#fall)" stroke-width="9" opacity="0.052" fill="none"/>
+    <path d="M597 369C695 369 678 203 768 203" stroke="url(#fall)" stroke-width="1.9" opacity="0.62" fill="none"/>
+    <g stroke-dasharray="24 281" opacity="0" style="animation:fly23 12s linear -0s infinite">
+      <path d="M597 369C695 369 678 203 768 203" stroke="#ba9bff" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M597 369C695 369 678 203 768 203" stroke="#ba9bff" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M597 369C695 369 678 203 768 203" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <rect x="289" y="350.5" width="308" height="37" rx="11" fill="#191b37" opacity="1" stroke="#51477e" stroke-width="1"/>
+    <g opacity="0" style="animation:on24 12s ease-in-out -0s infinite">
+      <rect x="289" y="350.5" width="308" height="37" rx="11" fill="#32265a" opacity="1" stroke="#ba9bff" stroke-width="1.6"/>
+    </g>
+    <text x="304" y="375" font-size="16" font-weight="700" text-anchor="start" fill="#c5afff" letter-spacing="0.5" class="mono">D8</text>
+    <path d="M338 359v20" stroke="#514278" stroke-width="1.2" opacity="1" fill="none"/>
+    <text x="351" y="375.8" font-size="19" font-weight="500" text-anchor="start" fill="#f4f8ff" letter-spacing="-0.18">Extensibility</text>
+    <circle cx="289" cy="369" r="3.4" fill="#65e6ff" opacity="1" stroke="none" stroke-width="1"/>
+    <circle cx="597" cy="369" r="3.4" fill="#ba9bff" opacity="1" stroke="none" stroke-width="1"/>
+    <path d="M822 203H953" stroke="#6bf4cb" stroke-width="11" opacity="0.057" fill="none"/>
+    <path d="M822 203H953" stroke="#6bf4cb" stroke-width="2" opacity="0.74" fill="none"/>
+    <g stroke-dasharray="28 170" opacity="0" style="animation:fly25 12s linear -0s infinite">
+      <path d="M822 203H962" stroke="#6bf4cb" stroke-width="11.6" opacity="0.17" fill="none"/>
+      <path d="M822 203H962" stroke="#6bf4cb" stroke-width="4" opacity="1" fill="none"/>
+      <path d="M822 203H962" stroke="#f4f8ff" stroke-width="1.8" opacity="0.95" fill="none"/>
+    </g>
+    <g transform="translate(913 203) scale(1)">
+      <g transform="rotate(0)">
+        <path d="M-7-6L0 0-7 6" stroke="#6bf4cb" stroke-width="3" opacity="1" fill="none"/>
+      </g>
+    </g>
+    <!-- No ninth score. The verifier checks contracts, then synthesis collects the evidence. -->
+    <ellipse cx="110" cy="203" rx="98" ry="98" fill="url(#aqua)" opacity="0.33"/>
+    <circle cx="110" cy="203" r="63" fill="none" opacity="0.48" stroke="#65e6ff" stroke-width="2.4" stroke-dasharray="1 7.28"/>
+    <circle cx="110" cy="203" r="54" fill="none" opacity="0.45" stroke="#65e6ff" stroke-width="1.1"/>
+    <circle cx="110" cy="203" r="44" fill="#10192a" opacity="1" stroke="#65e6ff" stroke-width="1.6"/>
+    <circle cx="110" cy="203" r="41" fill="#65e6ff" opacity="0.095" stroke="none" stroke-width="1"/>
+    <g opacity="0" style="animation:on26 12s ease-in-out -0s infinite">
+      <ellipse cx="110" cy="203" rx="74" ry="74" fill="url(#aqua)" opacity="0.56"/>
+      <circle cx="110" cy="203" r="54" fill="none" opacity="1" stroke="#65e6ff" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(110 203) scale(1.6666666666666667)">
+      <path d="M-10 0H-4C1 0-2-9 4-9H10M-4 0C1 0-2 9 4 9H10M-4 0H10" stroke="#65e6ff" stroke-width="1.9" opacity="1" fill="none"/>
+    </g>
+    <text x="110" y="304" font-size="23" font-weight="700" text-anchor="middle" fill="#f4f8ff" letter-spacing="-0.45">Review lead</text>
+    <text x="110" y="129" font-size="16" font-weight="700" text-anchor="middle" fill="#65e6ff" letter-spacing="1.3" class="mono">DISPATCH</text>
+    <ellipse cx="788" cy="203" rx="98" ry="98" fill="url(#gold)" opacity="0.33"/>
+    <circle cx="788" cy="203" r="63" fill="none" opacity="0.48" stroke="#ffc27b" stroke-width="2.4" stroke-dasharray="1 7.28"/>
+    <circle cx="788" cy="203" r="54" fill="none" opacity="0.45" stroke="#ffc27b" stroke-width="1.1"/>
+    <circle cx="788" cy="203" r="44" fill="#10192a" opacity="1" stroke="#ffc27b" stroke-width="1.6"/>
+    <circle cx="788" cy="203" r="41" fill="#ffc27b" opacity="0.095" stroke="none" stroke-width="1"/>
+    <g opacity="0" style="animation:on27 12s ease-in-out -0s infinite">
+      <ellipse cx="788" cy="203" rx="74" ry="74" fill="url(#gold)" opacity="0.56"/>
+      <circle cx="788" cy="203" r="54" fill="none" opacity="1" stroke="#ffc27b" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(788 203) scale(1.6666666666666667)">
+      <path d="M-11-5H10L5-10M11 5H-10L-5 10" stroke="#ffc27b" stroke-width="1.9" opacity="1" fill="none"/>
+    </g>
+    <text x="788" y="304" font-size="23" font-weight="700" text-anchor="middle" fill="#f4f8ff" letter-spacing="-0.45">Protocol check</text>
+    <text x="788" y="129" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc27b" letter-spacing="1.3" class="mono">HANDOFFS</text>
+    <ellipse cx="1007" cy="203" rx="98" ry="98" fill="url(#gem)" opacity="0.33"/>
+    <circle cx="1007" cy="203" r="63" fill="none" opacity="0.48" stroke="#6bf4cb" stroke-width="2.4" stroke-dasharray="1 7.28"/>
+    <circle cx="1007" cy="203" r="54" fill="none" opacity="0.45" stroke="#6bf4cb" stroke-width="1.1"/>
+    <circle cx="1007" cy="203" r="44" fill="#10192a" opacity="1" stroke="#6bf4cb" stroke-width="1.6"/>
+    <circle cx="1007" cy="203" r="41" fill="#6bf4cb" opacity="0.095" stroke="none" stroke-width="1"/>
+    <g opacity="0" style="animation:on28 12s ease-in-out -0s infinite">
+      <ellipse cx="1007" cy="203" rx="74" ry="74" fill="url(#gem)" opacity="0.56"/>
+      <circle cx="1007" cy="203" r="54" fill="none" opacity="1" stroke="#6bf4cb" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(1007 203) scale(1.6666666666666667)">
+      <path d="M-8-11H4L9-6V11H-8ZM-3-5H1M-3 0H4M-3 5H4" stroke="#6bf4cb" stroke-width="1.9" opacity="1" fill="none"/>
+    </g>
+    <text x="1007" y="304" font-size="23" font-weight="700" text-anchor="middle" fill="#f4f8ff" letter-spacing="-0.45">Synthesis</text>
+    <text x="1007" y="129" font-size="16" font-weight="700" text-anchor="middle" fill="#6bf4cb" letter-spacing="1.3" class="mono">SCORECARD</text>
+  </g>
+  <rect x="1" y="1" width="1118" height="414" rx="21" fill="none" opacity="1" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>
