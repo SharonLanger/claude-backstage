@@ -1,0 +1,50 @@
+name: Publish the interactive case study
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - workflows/case-studies/multi-agent-runner-workflow.html
+      - .github/workflows/case-study-pages.yml
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Stage the case study
+        run: |
+          mkdir -p _site
+          file=multi-agent-runner-workflow.html
+          cp "workflows/case-studies/$file" "_site/$file"
+          # The Pages root redirects to the same named file the README buttons open.
+          printf '<!doctype html><html lang="en"><meta charset="utf-8"><title>Claude Backstage</title><meta http-equiv="refresh" content="0;url=./%s"><a href="./%s">Open the interactive case study</a></html>\n' "$file" "$file" > _site/index.html
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
