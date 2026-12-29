@@ -1,17 +1,17 @@
 # Workflows
 
-Structured processes for coordinating agents, managing context, and improving skills through repeatable stages. Each workflow includes its own setup guide, roles, and examples.
+## [![Theater Model](assets/theater-model.svg)](theater-model/README.md)
 
-### [Theater Model](theater-model/README.md)
+Split a **Play** into Acts. Each agent gets focused context and hands off work through files. The Stage Manager tracks where to resume, the Checklist Agent verifies outputs, and you approve key steps.
 
-Define a Play, split it into Acts, and coordinate agents through a Stage Manager. Focused contexts, file-based handoffs, independent checks, and human approval gates make progress easier to inspect and resume.
+[Start with the Play template](theater-model/template/README.md) · [Explore the design patterns](theater-model/design-patterns/README.md)
 
-Start with the [Play template](theater-model/template/README.md), then adapt the roles and stages to your task. The [design-pattern catalog](theater-model/design-patterns/README.md) explains the model's foundations.
+## [![Iterative Engineering](assets/iterative-engineering.svg)](iterative-engineering/README.md)
 
-### [Iterative Engineering](iterative-engineering/README.md)
+Apply the Theater Model to your **Claude Code skill**. Once you approve the tests, separate agents run them, diagnose failures, apply versioned fixes, and review the results. You decide when to advance to the next milestone.
 
-Bring a skill and improve it through milestones: approve tests, run them, diagnose failures, apply versioned fixes, and review quality before advancing. Separate agent roles handle testing, reasoning, changes, and review.
+[Walk through a mock run](iterative-engineering/core/docs/walkthrough.md) · [Set up a run](iterative-engineering/core/implementation/runner-guide.md)
 
-Start with the [walkthrough](iterative-engineering/core/docs/walkthrough.md) and use the [runner guide](iterative-engineering/core/implementation/runner-guide.md) to prepare a run. The scaffold supplies the process; you supply the skill, and files marked `-mock` illustrate artifacts rather than actual results.
+---
 
 [← Claude Backstage](../README.md)
