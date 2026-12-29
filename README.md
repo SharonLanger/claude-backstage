@@ -16,6 +16,8 @@ Processes for coordinating agents and developing skills through repeatable stage
 - [Theater Model](workflows/theater-model/README.md) — How agents collaborate.
 - [Iterative Engineering](workflows/iterative-engineering/README.md) — How agents build and improve.
 
+[![🚀 See both workflows in action — interactive case study](workflows/assets/launch-case-study.svg)](https://sharonlanger.github.io/claude-backstage/multi-agent-runner-workflow.html)
+
 ## 🛠️ [Scripts](scripts/README.md)
 
 Utilities for automating repetitive work and supporting development workflows. No scripts are listed yet.

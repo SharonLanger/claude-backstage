@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="246" viewBox="0 0 1120 246" role="img" aria-labelledby="title desc">
-  <title id="title">Launch interactive case study · Coming soon</title>
-  <desc id="desc">Meet the cast and follow a fix in sl-blueprint-run. The interactive case study is coming soon.</desc>
+  <title id="title">Launch interactive case study</title>
+  <desc id="desc">Meet the cast and follow a fix in sl-blueprint-run.</desc>
   <defs>
     <clipPath id="frame">
       <rect width="1120" height="246" rx="22"/>
@@ -215,7 +215,7 @@
       <path d="M1015 93l10 10-10 10" stroke="#623034" stroke-width="4" opacity="0.55" fill="none"/>
       <path d="M1028 93l10 10-10 10" stroke="#27152b" stroke-width="4" opacity="1" fill="none"/>
     </g>
-    <text x="873" y="211" font-size="20" font-weight="600" text-anchor="middle" fill="#ffdece" letter-spacing="3.6" class="mono">COMING SOON</text>
+    <text x="873" y="211" font-size="20" font-weight="600" text-anchor="middle" fill="#ffdece" letter-spacing="3.6" class="mono">18-STEP WALKTHROUGH</text>
   </g>
   <rect x="1" y="1" width="1118" height="244" rx="21" fill="none" opacity="1" stroke="url(#edge)" stroke-width="1.5"/>
 </svg>
