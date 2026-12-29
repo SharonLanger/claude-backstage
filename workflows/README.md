@@ -1,4 +1,4 @@
-# Workflows
+# ![Workflows](assets/workflows.svg)
 
 ## [![Theater Model](assets/theater-model.svg)](theater-model/README.md)
 
